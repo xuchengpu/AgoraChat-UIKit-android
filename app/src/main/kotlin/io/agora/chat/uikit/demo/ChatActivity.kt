@@ -14,6 +14,7 @@ class ChatActivity: UIKitChatActivity() {
         builder.setOnMessageForwardCallback(object : OnMessageForwardCallback {
             override fun onForwardSuccess(message: ChatMessage?) {
                 mContext.showToast(R.string.message_forward_success)
+                mContext.showToast(io.agora.chat.uikit.R.string.uikit_attach_file)
             }
 
             override fun onForwardError(code: Int, errorMsg: String?) {
