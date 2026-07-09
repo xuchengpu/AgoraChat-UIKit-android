@@ -1,6 +1,11 @@
 package io.agora.chat.uikit.common.impl
 
 import android.content.Context
+import android.os.Build.VERSION.SDK_INT
+import coil.Coil
+import coil.ImageLoader
+import coil.decode.GifDecoder
+import coil.decode.ImageDecoderDecoder
 import io.agora.chat.uikit.ChatUIKitConfig
 import io.agora.chat.uikit.common.ChatClient
 import io.agora.chat.uikit.common.ChatConnectionListener
@@ -45,6 +50,7 @@ internal class ChatUIKitClientImpl: IChatUIKitClient {
     private val _notifier: ChatUIKitNotifier by lazy { ChatUIKitNotifier(context) }
     companion object {
         private const val TAG = "IChatUIKitClient"
+        private const val uiKitVersion = "4.16.0"
     }
     override fun init(context: Context, options: ChatOptions?) {
         ChatLog.e(TAG, "UIKIt init")
@@ -56,6 +62,19 @@ internal class ChatUIKitClientImpl: IChatUIKitClient {
             return
         }
         this.context = context.applicationContext
+
+        val gifEnabledLoader = ImageLoader.Builder(context)
+            .components {
+                if ( SDK_INT >= 28 ) {
+                    add(ImageDecoderDecoder.Factory())
+                } else {
+                    add(GifDecoder.Factory())
+                }
+            }.build()
+
+        //设置全局唯一实例
+        Coil.setImageLoader(gifEnabledLoader)
+
         var chatOptions: ChatOptions? = null
         if (options == null) {
             chatOptions = ChatOptions().apply {
@@ -69,6 +88,7 @@ internal class ChatUIKitClientImpl: IChatUIKitClient {
         } else {
             chatOptions = options
         }
+        chatOptions.uiKitVersion = uiKitVersion
         ChatClient.getInstance().init(context, chatOptions)
         addChatListenersWrapper()
         isInit.set(true)

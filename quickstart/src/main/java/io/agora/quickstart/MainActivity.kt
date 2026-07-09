@@ -1,9 +1,9 @@
-package com.easemob.quickstart
+package io.agora.quickstart
 
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.view.View
-import com.easemob.quickstart.databinding.ActivityMainBinding
+import io.agora.quickstart.databinding.ActivityMainBinding
 import io.agora.chat.uikit.ChatUIKitClient
 import io.agora.chat.uikit.common.ChatLog
 import io.agora.chat.uikit.common.ChatOptions

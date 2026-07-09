@@ -3,6 +3,7 @@ package io.agora.chat.uikit.feature.conversation.widgets
 import android.content.Context
 import android.graphics.drawable.Drawable
 import android.util.AttributeSet
+import android.util.Log
 import android.view.LayoutInflater
 import android.view.View
 import android.widget.LinearLayout
@@ -23,16 +24,16 @@ import io.agora.chat.uikit.common.impl.OnItemClickListenerImpl
 import io.agora.chat.uikit.common.impl.OnItemLongClickListenerImpl
 import io.agora.chat.uikit.common.impl.OnMenuItemClickListenerImpl
 import io.agora.chat.uikit.databinding.UikitConversationListBinding
-import io.agora.chat.uikit.feature.conversation.interfaces.OnLoadConversationListener
 import io.agora.chat.uikit.feature.conversation.adapter.ChatUIKitConversationListAdapter
 import io.agora.chat.uikit.feature.conversation.config.ChatUIKitConvItemConfig
 import io.agora.chat.uikit.feature.conversation.interfaces.IConvItemStyle
+import io.agora.chat.uikit.feature.conversation.interfaces.IConvMenu
 import io.agora.chat.uikit.feature.conversation.interfaces.IConversationListLayout
 import io.agora.chat.uikit.feature.conversation.interfaces.IUIKitConvListResultView
 import io.agora.chat.uikit.feature.conversation.interfaces.OnConversationListChangeListener
+import io.agora.chat.uikit.feature.conversation.interfaces.OnLoadConversationListener
 import io.agora.chat.uikit.feature.conversation.interfaces.UnreadDotPosition
 import io.agora.chat.uikit.feature.conversation.interfaces.UnreadStyle
-import io.agora.chat.uikit.feature.conversation.interfaces.IConvMenu
 import io.agora.chat.uikit.interfaces.ChatUIKitMessageListener
 import io.agora.chat.uikit.interfaces.OnItemClickListener
 import io.agora.chat.uikit.interfaces.OnItemLongClickListener
@@ -47,6 +48,8 @@ import io.agora.chat.uikit.model.chatConversation
 import io.agora.chat.uikit.viewmodel.conversations.ChatUIKitConversationListViewModel
 import io.agora.chat.uikit.viewmodel.conversations.IConversationListRequest
 import io.agora.chat.uikit.widget.ChatUIKitImageView
+import kotlinx.coroutines.launch
+
 
 class ChatUIKitConversationListLayout @JvmOverloads constructor(
     private val context: Context,
@@ -177,22 +180,25 @@ class ChatUIKitConversationListLayout @JvmOverloads constructor(
                 }
             }
         })
+        setAdapterListener(listAdapter)
 
-        listAdapter?.setOnItemClickListener(OnItemClickListenerImpl {
-            view, position ->
+        ChatUIKitClient.addChatMessageListener(chatMessageListener)
+    }
+
+    private fun setAdapterListener(adapter: ChatUIKitConversationListAdapter?) {
+        adapter?.setOnItemClickListener(OnItemClickListenerImpl {
+                view, position ->
             itemClickListener?.onItemClick(view, position)
         })
 
-        listAdapter?.setOnItemLongClickListener(OnItemLongClickListenerImpl {
-            view, position ->
+        adapter?.setOnItemLongClickListener(OnItemLongClickListenerImpl {
+                view, position ->
             if (itemLongClickListener != null && itemLongClickListener?.onItemLongClick(view, position) == true) {
                 return@OnItemLongClickListenerImpl true
             }
             showDefaultMenu(view, position)
             return@OnItemLongClickListenerImpl true
         })
-
-        ChatUIKitClient.addChatMessageListener(chatMessageListener)
     }
 
     override fun onDetachedFromWindow() {
@@ -326,9 +332,6 @@ class ChatUIKitConversationListLayout @JvmOverloads constructor(
         listAdapter?.setConversationItemConfig(itemConfig)
     }
 
-    override fun setItemBackGround(backGround: Drawable?) {
-        
-    }
 
     override fun setItemHeight(height: Int) {
         itemConfig.itemHeight = height.toFloat()
@@ -418,7 +421,13 @@ class ChatUIKitConversationListLayout @JvmOverloads constructor(
                 }
             } ?: concatAdapter.addAdapter(adapter)
             listAdapter = this
+            //自定义adapter需要自己配置itemConfig
+            itemConfig = adapter.config
+            setAdapterListener(listAdapter)
             listAdapter!!.setConversationItemConfig(itemConfig)
+            lifecycleScope.launch {
+                listAdapter?.notifyDataSetChanged()
+            }
         }
     }
 

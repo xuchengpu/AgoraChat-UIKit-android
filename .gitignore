@@ -14,4 +14,4 @@
 .externalNativeBuild
 .cxx
 local.properties
-maven-push-release.gradle
+chat-uikit/build

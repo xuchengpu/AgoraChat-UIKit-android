@@ -149,14 +149,14 @@ implementation(project(mapOf("path" to ":ease-im-kit")))
 打开 `MainActivity` 文件，并替换为如下代码：
 
 ```kotlin
-package com.easemob.quickstart
+package io.agora.quickstart
 
 import android.content.Context
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.view.View
 import android.widget.Toast
-import com.easemob.quickstart.databinding.ActivityMainBinding
+import io.agora.quickstart.databinding.ActivityMainBinding
 import io.agora.chat.uikit.EaseIM
 import io.agora.chat.uikit.common.ChatConnectionListener
 import io.agora.chat.uikit.common.ChatLog
