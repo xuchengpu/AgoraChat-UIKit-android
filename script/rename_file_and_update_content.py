@@ -760,6 +760,7 @@ files_map = {
 }
 #仅涉及到改文件内容，不涉及改文件名
 extra_strings_map = {
+    "io.agora.uikit":"io.agora.chat.uikit",
     #value
     "EASE_RECORD_ERROR":"UIKIT_RECORD_ERROR",
     #viewBinding
