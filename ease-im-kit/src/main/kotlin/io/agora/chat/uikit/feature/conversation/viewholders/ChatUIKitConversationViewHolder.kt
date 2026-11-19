@@ -7,13 +7,13 @@ import coil.load
 import io.agora.chat.uikit.ChatUIKitClient
 import io.agora.chat.uikit.R
 import io.agora.chat.uikit.base.ChatUIKitBaseRecyclerViewAdapter
+import io.agora.chat.uikit.common.ChatLog
 import io.agora.chat.uikit.common.ChatMessageDirection
 import io.agora.chat.uikit.common.ChatMessageStatus
 import io.agora.chat.uikit.common.ChatType
 import io.agora.chat.uikit.common.ChatUIKitConstant
-import io.agora.chat.uikit.common.extensions.getChatroomName
 import io.agora.chat.uikit.common.extensions.getEmojiText
-import io.agora.chat.uikit.common.extensions.getGroupNameFromId
+import io.agora.chat.uikit.common.extensions.getDisplayInfo
 import io.agora.chat.uikit.common.extensions.getMessageDigest
 import io.agora.chat.uikit.common.extensions.getTextHeight
 import io.agora.chat.uikit.common.extensions.getDateFormat
@@ -29,8 +29,6 @@ import io.agora.chat.uikit.feature.conversation.config.showUnreadCount
 import io.agora.chat.uikit.model.ChatUIKitConversation
 import io.agora.chat.uikit.model.isChatRoom
 import io.agora.chat.uikit.model.isGroupChat
-import io.agora.chat.uikit.provider.getSyncProfile
-import io.agora.chat.uikit.provider.getSyncUser
 
 class ChatUIKitConversationViewHolder(
     private val viewBinding: UikitItemConversationListBinding,
@@ -39,16 +37,10 @@ class ChatUIKitConversationViewHolder(
     private var bgDrawable: Drawable? = null
 
     init {
-        config?.bindView(viewBinding)
-    }
-
-    override fun initView(viewBinding: ViewBinding?) {
-        super.initView(viewBinding)
-        viewBinding?.let {
-            if (it is UikitItemConversationListBinding) {
-                ChatUIKitClient.getConfig()?.avatarConfig?.setAvatarStyle(it.avatar)
-                bgDrawable = it.root.background
-            }
+        viewBinding.let {
+            ChatUIKitClient.getConfig()?.avatarConfig?.setAvatarStyle(it.avatar)
+            config?.bindView(it)
+            bgDrawable = config?.itemBackground?:it.root.background
         }
     }
 
@@ -77,39 +69,21 @@ class ChatUIKitConversationViewHolder(
                     itemView.background = bgDrawable
                 }
                 // Set conversation avatar and name.
-                var placeholderRes = R.drawable.uikit_default_avatar
-                if (item.isGroupChat()) {
-                    placeholderRes = R.drawable.uikit_default_group_avatar
+                val displayInfo = item.getDisplayInfo()
+                val placeholderRes = when {
+                    item.isGroupChat() -> R.drawable.uikit_default_group_avatar
+                    item.isChatRoom() -> R.drawable.ease_default_chatroom_avatar
+                    else -> R.drawable.uikit_default_avatar
+                }
+                name.text = displayInfo.name
+                if (displayInfo.avatar.isNullOrEmpty()) {
                     avatar.setImageResource(placeholderRes)
-                    name.text = item.conversationId.getGroupNameFromId()
-                    // Set custom data provided by user
-                    ChatUIKitClient.getGroupProfileProvider()?.getSyncProfile(item.conversationId)?.let { profile ->
-                        avatar.load(profile.avatar) {
-                            placeholder(placeholderRes)
-                            error(placeholderRes)
-                        }
-                        if (profile.name.isNullOrEmpty()) {
-                            name.text = profile.name
-                        }
-                    }
-                } else if (item.isChatRoom()) {
-                    placeholderRes = R.drawable.ease_default_chatroom_avatar
-                    avatar.setImageResource(placeholderRes)
-                    name.text = item.conversationId.getChatroomName()
                 } else {
-                    name.text = item.conversationId
-                    avatar.setImageResource(placeholderRes)
-                    ChatUIKitClient.getUserProvider()?.getSyncUser(item.conversationId)?.let { user ->
-                        avatar.load(user.avatar) {
-                            placeholder(placeholderRes)
-                            error(placeholderRes)
-                        }
-                        name.text = user.getRemarkOrName()
+                    avatar.load(displayInfo.avatar) {
+                        placeholder(placeholderRes)
+                        error(placeholderRes)
                     }
                 }
-
-
-
 
                 // Set @ message in group chat
                 if (item.isGroupChat()) {

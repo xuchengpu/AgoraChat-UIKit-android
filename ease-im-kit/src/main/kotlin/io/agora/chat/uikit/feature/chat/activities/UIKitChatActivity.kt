@@ -12,11 +12,11 @@ import androidx.activity.result.contract.ActivityResultContracts
 import io.agora.chat.uikit.ChatUIKitClient
 import io.agora.chat.uikit.R
 import io.agora.chat.uikit.base.ChatUIKitBaseActivity
-import io.agora.chat.uikit.common.ChatClient
 import io.agora.chat.uikit.common.ChatError
 import io.agora.chat.uikit.common.ChatLog
 import io.agora.chat.uikit.common.ChatUIKitConstant
 import io.agora.chat.uikit.common.extensions.hasRoute
+import io.agora.chat.uikit.common.extensions.resolveConversationDisplayInfo
 import io.agora.chat.uikit.common.extensions.showToast
 import io.agora.chat.uikit.common.permission.PermissionCompat
 import io.agora.chat.uikit.common.permission.PermissionsManager
@@ -26,8 +26,6 @@ import io.agora.chat.uikit.feature.chat.enums.ChatUIKitType
 import io.agora.chat.uikit.feature.chat.interfaces.OnChatExtendMenuItemClickListener
 import io.agora.chat.uikit.feature.chat.interfaces.OnChatRecordTouchListener
 import io.agora.chat.uikit.feature.chat.interfaces.OnMessageSendCallback
-import io.agora.chat.uikit.provider.getSyncProfile
-import io.agora.chat.uikit.provider.getSyncUser
 
 open class UIKitChatActivity: ChatUIKitBaseActivity<UikitActivityChatBinding>() {
 
@@ -196,19 +194,7 @@ open class UIKitChatActivity: ChatUIKitBaseActivity<UikitActivityChatBinding>() 
     }
 
     private fun getChatTitle(conversationId: String?, chatType: ChatUIKitType): String? {
-        return when (chatType) {
-            ChatUIKitType.SINGLE_CHAT -> {
-                ChatUIKitClient.getUserProvider()?.getSyncUser(conversationId)?.getRemarkOrName() ?: conversationId
-            }
-            ChatUIKitType.GROUP_CHAT -> {
-                ChatUIKitClient.getGroupProfileProvider()?.getSyncProfile(conversationId)?.name
-                ?: ChatClient.getInstance().groupManager().getGroup(conversationId)?.groupName
-                ?: conversationId
-            }
-            ChatUIKitType.CHATROOM -> {
-                ChatClient.getInstance().chatroomManager().getChatRoom(conversationId)?.name ?: conversationId
-            }
-        }
+        return resolveConversationDisplayInfo(conversationId, chatType).name
     }
 
     private fun onRequestResult(result: Map<String, Boolean>?, requestCode: Int) {

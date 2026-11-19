@@ -1,5 +1,6 @@
 package io.agora.chat.uikit.feature.chat.widgets
 
+import android.app.ProgressDialog.show
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
@@ -32,6 +33,7 @@ import io.agora.chat.uikit.common.ChatMessageDirection
 import io.agora.chat.uikit.common.ChatMessagePinInfo
 import io.agora.chat.uikit.common.ChatMessagePinOperation
 import io.agora.chat.uikit.common.ChatMessageReactionChange
+import io.agora.chat.uikit.common.ChatMessageReadReceipt
 import io.agora.chat.uikit.common.ChatMessageType
 import io.agora.chat.uikit.common.ChatRecallMessageInfo
 import io.agora.chat.uikit.common.ChatTextMessageBody
@@ -39,6 +41,7 @@ import io.agora.chat.uikit.common.ChatThread
 import io.agora.chat.uikit.common.ChatType
 import io.agora.chat.uikit.common.bus.ChatUIKitFlowBus
 import io.agora.chat.uikit.common.enums.ChatUIKitFinishReason
+import io.agora.chat.uikit.common.extensions.hideSoftKeyboard
 import io.agora.chat.uikit.common.extensions.isSuccess
 import io.agora.chat.uikit.common.extensions.lifecycleScope
 import io.agora.chat.uikit.common.extensions.mainScope
@@ -52,7 +55,6 @@ import io.agora.chat.uikit.feature.chat.controllers.ChatUIKitDialogController
 import io.agora.chat.uikit.feature.chat.controllers.ChatUIKitMessageEditController
 import io.agora.chat.uikit.feature.chat.controllers.ChatUIKitMessageMultipleSelectController
 import io.agora.chat.uikit.feature.chat.controllers.ChatUIKitMessageReplyController
-import io.agora.chat.uikit.feature.chat.controllers.ChatUIKitMessageReportController
 import io.agora.chat.uikit.feature.chat.controllers.ChatUIKitMessageTranslationController
 import io.agora.chat.uikit.feature.chat.controllers.ChatUIKitNotificationController
 import io.agora.chat.uikit.feature.chat.controllers.ChatUIKitPinMessageController
@@ -67,14 +69,13 @@ import io.agora.chat.uikit.feature.chat.interfaces.OnChatErrorListener
 import io.agora.chat.uikit.feature.chat.interfaces.OnChatFinishListener
 import io.agora.chat.uikit.feature.chat.interfaces.OnChatLayoutListener
 import io.agora.chat.uikit.feature.chat.interfaces.OnChatRecordTouchListener
-import io.agora.chat.uikit.feature.chat.interfaces.OnMessageAckSendCallback
+import io.agora.chat.uikit.feature.chat.interfaces.OnMessageReadReceiptSendCallback
 import io.agora.chat.uikit.feature.chat.interfaces.OnMessageListItemClickListener
 import io.agora.chat.uikit.feature.chat.interfaces.OnMessageListTouchListener
 import io.agora.chat.uikit.feature.chat.interfaces.OnModifyMessageListener
 import io.agora.chat.uikit.feature.chat.interfaces.OnMultipleSelectRemoveMsgListener
 import io.agora.chat.uikit.feature.chat.interfaces.OnReactionMessageListener
 import io.agora.chat.uikit.feature.chat.interfaces.OnRecallMessageResultListener
-import io.agora.chat.uikit.feature.chat.interfaces.OnReportMessageListener
 import io.agora.chat.uikit.feature.chat.interfaces.OnTranslationMessageListener
 import io.agora.chat.uikit.feature.chat.reply.interfaces.OnMessageReplyViewClickListener
 import io.agora.chat.uikit.feature.thread.ChatUIKitCreateThreadActivity
@@ -136,13 +137,6 @@ class ChatUIKitLayout @JvmOverloads constructor(
      */
     private val chatMessageEditController: ChatUIKitMessageEditController by lazy {
         ChatUIKitMessageEditController(mContext, this)
-    }
-
-    /**
-     * Use to control the logic of chat message reporting.
-     */
-    private val chatMessageReportController: ChatUIKitMessageReportController by lazy {
-        ChatUIKitMessageReportController(mContext, this)
     }
 
     /**
@@ -245,11 +239,6 @@ class ChatUIKitLayout @JvmOverloads constructor(
     private var modifyMessageListener: OnModifyMessageListener? = null
 
     /**
-     * listener for report message
-     */
-    private var reportMessageListener: OnReportMessageListener? = null
-
-    /**
      * Used to monitor touch events for sending voice
      */
     private var recordTouchListener: OnChatRecordTouchListener? = null
@@ -274,13 +263,15 @@ class ChatUIKitLayout @JvmOverloads constructor(
      */
     private var multipleSelectRemoveMsgListener: OnMultipleSelectRemoveMsgListener? = null
 
+    private var voiceRecorderDialog:ChatUIKitVoiceRecorderDialog?=null
+
     private val chatMessageListener = object : ChatUIKitMessageListener() {
         override fun onMessageReceived(messages: MutableList<ChatMessage>?) {
             var refresh = false
             if (messages != null) {
                 for (message in messages) {
-                    sendGroupReadAck(message)
-                    sendReadAck(message)
+                    sendGroupReadReceipt(message)
+                    sendReadReceipt(message)
                     // group message
                     val username: String? =
                         if (message.chatType === ChatType.GroupChat || message.chatType === ChatType.ChatRoom) {
@@ -334,9 +325,13 @@ class ChatUIKitLayout @JvmOverloads constructor(
             }
         }
 
-        override fun onMessageRead(messages: MutableList<ChatMessage>?) {
-            super.onMessageRead(messages)
-            refreshMessages(messages)
+        override fun onMessageReadReceipts(receipts: MutableList<ChatMessageReadReceipt>?) {
+            super.onMessageReadReceipts(receipts)
+            receipts?.mapNotNull {
+                ChatClient.getInstance().chatManager().getMessage(it.messageId)
+            }?.let { messages ->
+                refreshMessages(messages)
+            }
         }
 
         override fun onMessageDelivered(messages: MutableList<ChatMessage>?) {
@@ -411,13 +406,6 @@ class ChatUIKitLayout @JvmOverloads constructor(
             }?:kotlin.run{
                 chatPinMessageController.fetchPinnedMessagesFromServer()
             }
-        }
-    }
-
-    private val conversationListener = object : ChatUIKitConversationListener() {
-
-        override fun onConversationRead(from: String?, to: String?) {
-            chatBinding.layoutChatMessage.notifyDataSetChanged()
         }
     }
 
@@ -565,7 +553,7 @@ class ChatUIKitLayout @JvmOverloads constructor(
             }
 
             override fun onToggleVoiceBtnClicked() {
-                ChatUIKitVoiceRecorderDialog(mContext, conversationId).apply {
+                voiceRecorderDialog=ChatUIKitVoiceRecorderDialog(mContext, conversationId).apply {
                     if (mContext is AppCompatActivity) {
                         show(mContext.supportFragmentManager, "ease_chat_voice_recorder_dialog")
                         setOnVoiceRecorderClickListener(object : OnVoiceRecorderClickListener {
@@ -585,21 +573,20 @@ class ChatUIKitLayout @JvmOverloads constructor(
             }
 
         })
-        chatBinding.layoutChatMessage.setOnMessageAckSendCallback(object :
-            OnMessageAckSendCallback {
+        chatBinding.layoutChatMessage.setOnMessageReadReceiptSendCallback(object :
+            OnMessageReadReceiptSendCallback {
 
-            override fun onSendAckSuccess(message: ChatMessage?) {
-                super.onSendAckSuccess(message)
+            override fun onSendReadReceiptSuccess(message: ChatMessage?) {
+                super.onSendReadReceiptSuccess(message)
                 sendChatUpdateEvent()
-                listener?.onSendAckSuccess(message)
+                listener?.onSendReadReceiptSuccess(message)
             }
 
-            override fun onSendAckError(message: ChatMessage?, code: Int, errorMsg: String?) {
-                listener?.onSendAckError(message, code, errorMsg)
+            override fun onSendReadReceiptError(message: ChatMessage?, code: Int, errorMsg: String?) {
+                listener?.onSendReadReceiptError(message, code, errorMsg)
             }
         })
         ChatUIKitClient.addChatMessageListener(chatMessageListener)
-        ChatUIKitClient.addConversationListener(conversationListener)
     }
 
     private fun setMenuItemClickListener(message: ChatMessage?) {
@@ -625,9 +612,6 @@ class ChatUIKitLayout @JvmOverloads constructor(
                             chatDialogController.showRecallDialog(mContext) {
                                 recallMessage(message)
                             }
-                        }
-                        R.id.action_chat_report -> {
-                            chatMessageReportController.showReportDialog(message)
                         }
                         R.id.action_chat_reply -> {
                             chatMessageReplyController.showExtendMessageReplyView(message)
@@ -679,7 +663,6 @@ class ChatUIKitLayout @JvmOverloads constructor(
 
     override fun onDetachedFromWindow() {
         ChatUIKitClient.removeChatMessageListener(chatMessageListener)
-        ChatUIKitClient.removeConversationListener(conversationListener)
         groupChangeListener?.let { ChatUIKitClient.removeGroupChangeListener(it) }
         chatRoomListener?.let { ChatUIKitClient.removeChatRoomChangeListener(it) }
         typingHandler?.removeCallbacksAndMessages(null)
@@ -722,19 +705,8 @@ class ChatUIKitLayout @JvmOverloads constructor(
     }
 
     fun loadData(msgId: String? = "", pageSize: Int = 10) {
-        sendChannelAck()
         chatBinding.layoutChatMessage.loadData(msgId, pageSize)
         getInProgressMessages()
-    }
-
-    private fun sendChannelAck() {
-        if (loadDataType == ChatUIKitLoadDataType.LOCAL) {
-            ChatClient.getInstance().chatManager().getConversation(conversationId)?.let {
-                if (it.unreadMsgCount > 0) {
-                    viewModel?.sendChannelAck()
-                }
-            }
-        }
     }
 
     private fun getInProgressMessages() {
@@ -886,8 +858,8 @@ class ChatUIKitLayout @JvmOverloads constructor(
         }
     }
 
-    override fun sendTextMessage(content: String?, isNeedGroupAck: Boolean) {
-        viewModel?.sendTextMessage(content, isNeedGroupAck)
+    override fun sendTextMessage(content: String?, isNeedReadReceipt: Boolean) {
+        viewModel?.sendTextMessage(content, isNeedReadReceipt)
     }
 
     override fun sendAtMessage(content: String?) {
@@ -954,20 +926,12 @@ class ChatUIKitLayout @JvmOverloads constructor(
         viewModel?.recallMessage(message)
     }
 
-    override fun reportMessage(tag: String, reason: String, message: ChatMessage?) {
-        message?.msgId?.let { viewModel?.reportMessage(tag,reason, it) }
-    }
-
     override fun modifyMessage(messageId: String?, messageBodyModified: ChatMessageBody?) {
         viewModel?.modifyMessage(messageId, messageBodyModified)
     }
 
     override fun setOnEditMessageListener(listener: OnModifyMessageListener?) {
         this.modifyMessageListener = listener
-    }
-
-    override fun setOnReportMessageListener(listener: OnReportMessageListener?) {
-        this.reportMessageListener = listener
     }
 
     override fun setOnTranslationMessageListener(listener: OnTranslationMessageListener?) {
@@ -1006,27 +970,27 @@ class ChatUIKitLayout @JvmOverloads constructor(
         this.multipleSelectRemoveMsgListener = listener
     }
 
-    override fun ackConversationReadSuccess() {
+    override fun clearConversationUnreadMessageCountSuccess() {
 
     }
 
-    override fun ackConversationReadFail(code: Int, message: String?) {
+    override fun clearConversationUnreadMessageCountFail(code: Int, message: String?) {
         listener?.onError(code, message)
     }
 
-    override fun ackGroupMessageReadSuccess() {
+    override fun sendGroupMessageReadReceiptSuccess() {
 
     }
 
-    override fun ackGroupMessageReadFail(code: Int, message: String?) {
+    override fun sendGroupMessageReadReceiptFail(code: Int, message: String?) {
         listener?.onError(code, message)
     }
 
-    override fun ackMessageReadSuccess() {
+    override fun sendMessageReadReceiptSuccess() {
 
     }
 
-    override fun ackMessageReadFail(code: Int, message: String?) {
+    override fun sendMessageReadReceiptFail(code: Int, message: String?) {
         listener?.onError(code, message)
     }
 
@@ -1154,14 +1118,6 @@ class ChatUIKitLayout @JvmOverloads constructor(
         listener?.onError(code, error)
     }
 
-    override fun onReportMessageSuccess(msgId: String) {
-        reportMessageListener?.onReportMessageSuccess(msgId)
-    }
-
-    override fun onReportMessageFail(msgId: String, code: Int, error: String) {
-        reportMessageListener?.onReportMessageFailure(msgId,code,error)
-    }
-
     override fun onTranslationMessageSuccess(message: ChatMessage?) {
         refresh(message)
         translationMessageListener?.onTranslationMessageSuccess(message)
@@ -1284,7 +1240,7 @@ class ChatUIKitLayout @JvmOverloads constructor(
             }
         }
 
-        override fun onMemberJoined(roomId: String?, participant: String?) {
+        override fun onMemberJoined(roomId: String?, participant: String?, ext: String?) {
 
         }
 
@@ -1315,11 +1271,11 @@ class ChatUIKitLayout @JvmOverloads constructor(
         finishListener?.onChatFinish(reason, id)
     }
 
-    private fun sendReadAck(message: ChatMessage) {
+    private fun sendReadReceipt(message: ChatMessage) {
         // enable send channel ack and should not show unread notification in chat
         if (ChatUIKitClient.getConfig()?.chatConfig?.enableSendChannelAck == true && ChatUIKitClient.getConfig()?.chatConfig?.showUnreadNotificationInChat == false) {
-            //It is a received message, a read ack message has not been sent and it is a single chat
-            if (message.direct() === ChatMessageDirection.RECEIVE && !message.isAcked && message.chatType === ChatType.Chat) {
+            //It is a received message, a read receipt has not been sent and it is a single chat
+            if (message.direct() === ChatMessageDirection.RECEIVE && !message.isPeerRead && message.chatType === ChatType.Chat) {
                 val type = message.type
                 //Video, voice and files need to be clicked before sending
                 if (type === ChatMessageType.VIDEO || type === ChatMessageType.VOICE || type === ChatMessageType.FILE) {
@@ -1329,18 +1285,18 @@ class ChatUIKitLayout @JvmOverloads constructor(
                 if (!TextUtils.equals(message.conversationId(), conversationId)) {
                     return
                 }
-                viewModel?.sendMessageReadAck(message.msgId)
+                viewModel?.sendMessageReadReceipt(message.msgId)
             }
         }
     }
 
-    private fun sendGroupReadAck(message: ChatMessage) {
-        if (message.isNeedGroupAck && message.isUnread && TextUtils.equals(
+    private fun sendGroupReadReceipt(message: ChatMessage) {
+        if (message.isNeedReadReceipt && !message.isRead && TextUtils.equals(
                 message.conversationId(),
                 conversationId
             )
         ) {
-            viewModel?.sendGroupMessageReadAck(message.msgId, "")
+            viewModel?.sendGroupMessageReadReceipt(message.msgId, "")
         }
     }
 
@@ -1362,6 +1318,12 @@ class ChatUIKitLayout @JvmOverloads constructor(
 
     private fun isChatroomConv(): Boolean {
         return chatType?.getConversationType() == ChatConversationType.ChatRoom
+    }
+
+    fun stopRecorder(){
+        if (voiceRecorderDialog?.recordStatus == ChatUIKitVoiceRecorderDialog.RecordStatus.RECORDING){
+            voiceRecorderDialog?.toStopRecordStatus()
+        }
     }
 
     companion object {

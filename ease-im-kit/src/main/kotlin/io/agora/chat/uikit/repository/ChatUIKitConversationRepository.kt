@@ -13,11 +13,8 @@ import io.agora.chat.uikit.common.ChatSilentModeParam
 import io.agora.chat.uikit.common.ChatSilentModelType
 import io.agora.chat.uikit.common.ChatUIKitConstant
 import io.agora.chat.uikit.common.extensions.parse
-import io.agora.chat.uikit.common.helper.ChatUIKitPreferenceManager
 import io.agora.chat.uikit.common.suspends.clearSilentModeForConversation
 import io.agora.chat.uikit.common.suspends.deleteConversationFromServer
-import io.agora.chat.uikit.common.suspends.fetchConversationsFromServer
-import io.agora.chat.uikit.common.suspends.getSilentModeOfConversations
 import io.agora.chat.uikit.common.suspends.pinConversation
 import io.agora.chat.uikit.common.suspends.setSilentModeForConversation
 import io.agora.chat.uikit.model.ChatUIKitConversation
@@ -35,57 +32,23 @@ class ChatUIKitConversationRepository(
 ) {
     companion object {
         private const val TAG = "ConversationRep"
-        private const val LIMIT = 50
     }
 
     /**
-     * Load conversation list from local db or server.
+     * Load conversation list from local db.
+     * Conversations are synced automatically after login,
+     * controlled by [io.agora.chat.ChatOptions.setDataSyncType].
      */
     suspend fun loadData(): List<ChatUIKitConversation> =
         withContext(Dispatchers.IO) {
-            val hasLoaded: Boolean = ChatUIKitPreferenceManager.getInstance().isLoadedConversationsFromServer()
-            if (hasLoaded) {
-                if (ChatUIKitClient.DEBUG) {
-                    ChatLog.d(TAG, "loadData from local db")
+            chatManager.allConversationsBySort
+                // Filter system message and empty conversations.
+                ?.filter {
+                    it.conversationId() != ChatUIKitConstant.DEFAULT_SYSTEM_MESSAGE_ID
                 }
-                chatManager.allConversationsBySort
-                    // Filter system message and empty conversations.
-                    ?.filter {
-                        it.conversationId() != ChatUIKitConstant.DEFAULT_SYSTEM_MESSAGE_ID
-                    }
-                    ?.map {
-                        it.parse()
-                    } ?: listOf()
-            }else {
-                if (ChatUIKitClient.DEBUG) {
-                    ChatLog.d(TAG, "loadData from server")
-                }
-                var cursor: String? = null
-                do {
-                    val result = chatManager.fetchConversationsFromServer(LIMIT, cursor)
-                    val conversations = result.data
-
-                    try {
-                        val silentResult = pushManager.getSilentModeOfConversations(conversations)
-                        conversations.iterator().forEach {
-                            val conversation = it.parse()
-                            conversation.setSilent(silentResult[conversation.conversationId]?.isConversationRemindTypeEnabled ?: false)
-                        }
-                    } catch (e: Exception) {
-                        ChatLog.e(TAG, "getSilentModeOfConversations error: ${e.message}")
-                    }
-                    cursor = result.cursor
-                }while (!cursor.isNullOrEmpty())
-                ChatUIKitPreferenceManager.getInstance().setLoadedConversationsFromServer(true)
-                chatManager.allConversationsBySort
-                    // Filter system message and empty conversations.
-                    ?.filter {
-                        it.conversationId() != ChatUIKitConstant.DEFAULT_SYSTEM_MESSAGE_ID
-                    }
-                    ?.map {
-                        it.parse()
-                    } ?: listOf()
-            }
+                ?.map {
+                    it.parse()
+                } ?: listOf()
         }
 
     /**
@@ -104,8 +67,8 @@ class ChatUIKitConversationRepository(
      */
     suspend fun makeConversionRead(conversation: ChatUIKitConversation) =
         withContext(Dispatchers.IO) {
-            conversation.run {
-                chatConversation()?.markAllMessagesAsRead()
+            conversation.chatConversation()?.conversationId()?.let { conversationId ->
+                chatManager.asyncClearConversationUnreadMessageCount(conversationId, null)
             }
         }
 

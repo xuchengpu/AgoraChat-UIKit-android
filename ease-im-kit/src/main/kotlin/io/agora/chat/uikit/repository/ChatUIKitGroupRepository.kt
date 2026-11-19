@@ -7,7 +7,7 @@ import io.agora.chat.uikit.common.ChatError
 import io.agora.chat.uikit.common.ChatException
 import io.agora.chat.uikit.common.ChatGroup
 import io.agora.chat.uikit.common.ChatGroupManager
-import io.agora.chat.uikit.common.ChatGroupOptions
+import io.agora.chat.uikit.common.ChatGroupConfigs
 import io.agora.chat.uikit.common.extensions.getOwnerInfo
 import io.agora.chat.uikit.common.extensions.toUser
 import io.agora.chat.uikit.common.helper.ContactSortedHelper
@@ -20,7 +20,6 @@ import io.agora.chat.uikit.common.suspends.destroyChatGroup
 import io.agora.chat.uikit.common.suspends.fetchChatGroupMembers
 import io.agora.chat.uikit.common.suspends.fetchGroupDetails
 import io.agora.chat.uikit.common.suspends.fetchGroupMemberAllAttributes
-import io.agora.chat.uikit.common.suspends.fetchJoinedGroupsFromServer
 import io.agora.chat.uikit.common.suspends.leaveChatGroup
 import io.agora.chat.uikit.common.suspends.removeChatGroupMember
 import io.agora.chat.uikit.common.suspends.setGroupMemberAttributes
@@ -47,16 +46,6 @@ class ChatUIKitGroupRepository(
         private const val LIMIT = 200
     }
 
-    /**
-     * Load joined group list from local db or server.
-     */
-    suspend fun loadJoinedGroupData(
-        page:Int,pageSize: Int,needMemberCount:Boolean,needRole:Boolean
-    ):MutableList<ChatGroup> =
-        withContext(Dispatchers.IO){
-            groupManager.fetchJoinedGroupsFromServer(page, pageSize, needMemberCount, needRole)
-        }.toMutableList()
-
     suspend fun loadLocalJoinedGroupData():MutableList<ChatGroup> =
         withContext(Dispatchers.IO){
             groupManager.allGroups
@@ -67,14 +56,15 @@ class ChatUIKitGroupRepository(
      */
     suspend fun createGroup(
         groupName:String,
+        avatar:String,
         desc:String,
         members:MutableList<String>,
         reason:String,
-        options:ChatGroupOptions,
+        configs:ChatGroupConfigs,
     ):ChatGroup =
         withContext(Dispatchers.IO){
             groupManager.createChatGroup(
-                groupName, desc, members, reason, options
+                groupName, avatar, desc, members, reason, configs
             )
         }
 

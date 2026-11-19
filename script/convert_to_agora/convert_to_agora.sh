@@ -44,7 +44,7 @@ echo "----------------- is_package_to_shengwang = $is_package_to_shengwang -----
 cd ../../
 echo "当前路径：$(pwd)"
 # 清空本地改动,切换到agora分支
-git checkout -f ; git clean -fd ; git checkout dev; git branch -D dev-convert; git checkout -b dev-convert
+git checkout -f ; git clean -fd ; git checkout sdk-5.0; git branch -D dev-convert; git checkout -b dev-convert
 
 echo "current branch :"
 git branch

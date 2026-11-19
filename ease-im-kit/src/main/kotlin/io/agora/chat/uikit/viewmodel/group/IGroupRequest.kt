@@ -1,15 +1,10 @@
 package io.agora.chat.uikit.viewmodel.group
 
 import io.agora.chat.uikit.common.ChatConversationType
-import io.agora.chat.uikit.common.ChatGroupOptions
+import io.agora.chat.uikit.common.ChatGroupConfigs
 import io.agora.chat.uikit.viewmodel.IAttachView
 
 interface IGroupRequest : IAttachView {
-    /**
-     * load group list
-     */
-    fun loadJoinedGroupData(page:Int)
-
     /**
      * load local group list
      */
@@ -18,17 +13,19 @@ interface IGroupRequest : IAttachView {
     /**
      * Create Group
      * @param groupName
+     * @param avatar
      * @param desc
      * @param members
      * @param reason
-     * @param options
+     * @param configs
      */
     fun createGroup(
         groupName:String,
+        avatar:String,
         desc:String,
         members:MutableList<String>,
         reason:String,
-        options:ChatGroupOptions,
+        configs:ChatGroupConfigs,
     )
 
     /**

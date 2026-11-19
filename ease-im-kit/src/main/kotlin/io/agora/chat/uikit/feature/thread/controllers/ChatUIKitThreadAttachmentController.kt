@@ -11,7 +11,6 @@ import android.view.View
 import androidx.activity.result.ActivityResult
 import androidx.activity.result.ActivityResultLauncher
 import androidx.fragment.app.FragmentManager
-import io.agora.chat.uikit.ChatUIKitClient
 import io.agora.chat.uikit.R
 import io.agora.chat.uikit.common.ChatClient
 import io.agora.chat.uikit.common.ChatCustomMessageBody
@@ -24,7 +23,7 @@ import io.agora.chat.uikit.common.ChatVersionUtils
 import io.agora.chat.uikit.common.ChatUIKitConstant
 import io.agora.chat.uikit.common.dialog.CustomDialog
 import io.agora.chat.uikit.common.dialog.ChatUIKitContactBottomSheetFragment
-import io.agora.chat.uikit.common.extensions.getUserInfo
+import io.agora.chat.uikit.common.extensions.resolveConversationDisplayInfo
 import io.agora.chat.uikit.common.extensions.isSdcardExist
 import io.agora.chat.uikit.common.helper.ChatUIKitDingMessageHelper
 import io.agora.chat.uikit.common.utils.ChatUIKitCompat
@@ -36,8 +35,6 @@ import io.agora.chat.uikit.feature.thread.fragment.ChatUIKitCreateThreadFragment
 import io.agora.chat.uikit.interfaces.OnUserListItemClickListener
 import io.agora.chat.uikit.model.ChatUIKitUser
 import io.agora.chat.uikit.model.getNickname
-import io.agora.chat.uikit.provider.getSyncProfile
-import io.agora.chat.uikit.provider.getSyncUser
 import java.io.File
 import java.io.IOException
 
@@ -129,30 +126,7 @@ class ChatUIKitThreadAttachmentController(
 
             override fun onUserListItemClick(v: View?, position: Int, user: ChatUIKitUser?) {
                 super.onUserListItemClick(v, position, user)
-                var showName = when (chatType) {
-                    ChatUIKitType.GROUP_CHAT -> {
-                        val groupName = ChatUIKitClient.getGroupProfileProvider()?.getSyncProfile(conversationId)?.name
-                        if (groupName.isNullOrEmpty().not()) {
-                            groupName
-                        } else {
-                            ChatClient.getInstance().groupManager().getGroup(conversationId)?.groupName
-                                ?: conversationId
-                        }
-                    }
-                    ChatUIKitType.CHATROOM -> {
-                        ChatClient.getInstance().chatroomManager().getChatRoom(conversationId)?.name
-                            ?: conversationId
-                    }
-                    else -> {
-                        val nickname = ChatUIKitClient.getUserProvider()?.getSyncUser(conversationId)?.getRemarkOrName()
-                        if (nickname.isNullOrEmpty() || nickname == conversationId) {
-                            ChatClient.getInstance().chatManager().getConversation(conversationId)?.latestMessageFromOthers?.getUserInfo()?.name
-                                ?: conversationId
-                        } else {
-                            nickname
-                        }
-                    }
-                }
+                val showName = resolveConversationDisplayInfo(conversationId, chatType).name
 
                 CustomDialog(mContext
                     , mContext.getString(R.string.uikit_chat_message_user_card_select_title)

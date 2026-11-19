@@ -4,7 +4,6 @@ import android.net.Uri
 import android.view.View
 import io.agora.chat.uikit.feature.chat.activities.ChatUIKitShowNormalFileActivity
 import io.agora.chat.uikit.common.ChatClient
-import io.agora.chat.uikit.common.ChatException
 import io.agora.chat.uikit.common.ChatMessage
 import io.agora.chat.uikit.common.ChatMessageDirection
 import io.agora.chat.uikit.common.ChatNormalFileMessageBody
@@ -25,13 +24,9 @@ class ChatUIKitFileViewHolder(itemView: View) : ChatUIKitRowViewHolder(itemView)
             ChatUIKitShowNormalFileActivity.actionStart(mContext, message)
         }
         message?.run {
-            if(direct() == ChatMessageDirection.RECEIVE && !isAcked && chatType == ChatType.Chat) {
-                try {
-                    ChatClient.getInstance().chatManager()
-                        .ackMessageRead(from, msgId)
-                } catch (e: ChatException) {
-                    e.printStackTrace()
-                }
+            if(direct() == ChatMessageDirection.RECEIVE && !isPeerRead && chatType == ChatType.Chat) {
+                ChatClient.getInstance().chatManager()
+                    .asyncSendMessageReadReceipts(listOf(this), null)
             }
         }
     }

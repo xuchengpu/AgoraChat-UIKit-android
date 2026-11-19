@@ -6,27 +6,36 @@ import io.agora.MultiDeviceListener.GROUP_CREATE
 import io.agora.MultiDeviceListener.GROUP_DESTROY
 import io.agora.MultiDeviceListener.GROUP_JOIN
 import io.agora.MultiDeviceListener.GROUP_LEAVE
+import io.agora.chat.Contact
+import io.agora.chat.ChatOptions.DataSyncType
+import io.agora.chat.EMUserInfoManagerListener
 import io.agora.chat.uikit.ChatUIKitClient
 import io.agora.chat.uikit.common.bus.ChatUIKitFlowBus
 import io.agora.chat.uikit.common.extensions.createUnsentMessage
 import io.agora.chat.uikit.common.extensions.getUserInfo
 import io.agora.chat.uikit.common.extensions.isGroupChat
 import io.agora.chat.uikit.common.extensions.mainScope
+import io.agora.chat.uikit.common.extensions.parse
+import io.agora.chat.uikit.common.extensions.toProfile
 import io.agora.chat.uikit.common.helper.ChatUIKitAtMessageHelper
 import io.agora.chat.uikit.feature.invitation.enums.InviteMessageStatus
 import io.agora.chat.uikit.feature.invitation.helper.ChatUIKitNotificationMsgManager
 import io.agora.chat.uikit.feature.invitation.helper.RequestMsgHelper
 import io.agora.chat.uikit.interfaces.OnEventResultListener
+import io.agora.chat.uikit.model.ChatUIKitDataSyncEvent
 import io.agora.chat.uikit.model.ChatUIKitEvent
+import io.agora.chat.uikit.model.toUIKitEventType
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import java.util.Collections
+import kotlin.collections.filter
+import kotlin.collections.map
 
 
 internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListener, ChatGroupChangeListener,
     ChatContactListener, ChatConversationListener, ChatPresenceListener,
-    ChatMultiDeviceListener, ChatThreadChangeListener {
+    ChatMultiDeviceListener, ChatThreadChangeListener, EMUserInfoManagerListener {
 
     private val chatConnectionListener = Collections.synchronizedList(mutableListOf<ChatConnectionListener>())
     private val chatMessageListener = Collections.synchronizedList(mutableListOf<ChatMessageListener>())
@@ -49,6 +58,7 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
         ChatClient.getInstance().chatroomManager().addChatRoomChangeListener(chatroomListener)
         ChatClient.getInstance().addMultiDeviceListener(this)
         ChatClient.getInstance().chatThreadManager().addChatThreadChangeListener(this)
+        ChatClient.getInstance().userInfoManager().addUserInfoManagerListener(this)
     }
 
     fun removeListeners(){
@@ -58,9 +68,10 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
         ChatClient.getInstance().groupManager().removeGroupChangeListener(this)
         ChatClient.getInstance().contactManager().removeContactListener(this)
         ChatClient.getInstance().presenceManager().removeListener(this)
-        ChatClient.getInstance().chatroomManager().removeChatRoomListener(chatroomListener)
+        ChatClient.getInstance().chatroomManager().removeChatRoomChangeListener(chatroomListener)
         ChatClient.getInstance().removeMultiDeviceListener(this)
         ChatClient.getInstance().chatThreadManager().removeChatThreadChangeListener(this)
+        ChatClient.getInstance().userInfoManager().removeUserInfoManagerListener(this)
 
         chatConnectionListener.clear()
         chatMessageListener.clear()
@@ -240,6 +251,52 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
         }
     }
 
+    override fun onDatabaseOpened(username: String?) {
+        // DB 打开后、联系人回调到达前建立历史申请基线，防止升级后旧申请被重新计为未读。
+        ChatUIKitNotificationMsgManager.getInstance().initializeRequestReadCursor()
+        notifyDataChanged(ChatUIKitEvent.TYPE.CONVERSATION)
+        notifyDataChanged(ChatUIKitEvent.TYPE.CONTACT)
+        notifyDataChanged(ChatUIKitEvent.TYPE.GROUP)
+        chatConnectionListener.let {
+            for (connectionListener in it) {
+                try {
+                    connectionListener.onDatabaseOpened(username)
+                } catch (e: Exception) {
+                    e.printStackTrace()
+                }
+            }
+        }
+    }
+
+    override fun onDataSyncStart(type: DataSyncType?) {
+        postDataSyncState(type, ChatUIKitDataSyncEvent.STATE.STARTED)
+        chatConnectionListener.let {
+            for (connectionListener in it) {
+                try {
+                    connectionListener.onDataSyncStart(type)
+                } catch (e: Exception) {
+                    e.printStackTrace()
+                }
+            }
+        }
+    }
+
+    override fun onDataSyncFinish(type: DataSyncType?, errorCode: Int) {
+        postDataSyncState(type, ChatUIKitDataSyncEvent.STATE.FINISHED, errorCode)
+        if (errorCode == ChatError.EM_NO_ERROR) {
+            type.toUIKitEventType()?.let(::notifyDataChanged)
+        }
+        chatConnectionListener.let {
+            for (connectionListener in it) {
+                try {
+                    connectionListener.onDataSyncFinish(type, errorCode)
+                } catch (e: Exception) {
+                    e.printStackTrace()
+                }
+            }
+        }
+    }
+
     override fun onOfflineMessageSyncStart() {
 
     }
@@ -284,11 +341,11 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
         }
     }
 
-    override fun onGroupMessageRead(groupReadAcks: MutableList<ChatGroupReadAck>?) {
+    override fun onMessageReadReceipts(receipts: MutableList<ChatMessageReadReceipt>?) {
         chatMessageListener.let {
             for (messageListener in it) {
                 try {
-                    messageListener.onGroupMessageRead(groupReadAcks)
+                    messageListener.onMessageReadReceipts(receipts)
                 } catch (e: Exception) {
                     e.printStackTrace()
                 }
@@ -336,28 +393,21 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
         }
     }
 
-    override fun onMessageRead(messages: MutableList<ChatMessage>?) {
-        chatMessageListener.let {
-            for (messageListener in it) {
-                try {
-                    messageListener.onMessageRead(messages)
-                } catch (e: Exception) {
-                    e.printStackTrace()
-                }
-            }
-        }
-    }
-
     override fun onMessageRecalledWithExt(recallMessageInfo: MutableList<ChatRecallMessageInfo>?) {
         if (recallMessageInfo != null && recallMessageInfo.size > 0) {
-            for (message in recallMessageInfo) {
-                message.recallMessage?.let {
+            for (recallMessage in recallMessageInfo) {
+                recallMessage.recallMessage?.let {
                     if (it.isGroupChat() && ChatUIKitAtMessageHelper.get().isAtMeMsg(it)) {
                         ChatUIKitAtMessageHelper.get().removeAtMeGroup(it.conversationId())
                     }
-                    val recallMsg = it.createUnsentMessage(true)
-                    ChatClient.getInstance().chatManager().saveMessage(recallMsg)
                 }
+                val receiveMessage = ChatMessage.createReceiveMessage(ChatMessageType.TXT).apply {
+                    msgId =recallMessage.recallMessageId // 使用被撤回消息的 ID
+                    from = recallMessage.recallBy // 撤回者 ID
+                    chatType = recallMessage.recallMessage?.chatType // 聊天类型（单聊/群聊等）
+                }
+                val recallMsg = receiveMessage.createUnsentMessage(true)
+                ChatClient.getInstance().chatManager().getConversation(recallMessage.conversationId).insertMessage(recallMsg)
             }
         }
         chatMessageListener.let {
@@ -376,18 +426,6 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
             for (messageListener in it) {
                 try {
                     messageListener.onReactionChanged(messageReactionChangeList)
-                } catch (e: Exception) {
-                    e.printStackTrace()
-                }
-            }
-        }
-    }
-
-    override fun onReadAckForGroupMessageUpdated() {
-        chatMessageListener.let {
-            for (messageListener in it) {
-                try {
-                    messageListener.onReadAckForGroupMessageUpdated()
                 } catch (e: Exception) {
                     e.printStackTrace()
                 }
@@ -465,18 +503,20 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
         groupId: String?,
         groupName: String?,
         decliner: String?,
-        reason: String?
+        reason: String?,
+        applicant: String?
     ) {
         chatGroupChangeListener.let {
             for (groupListener in it) {
                 try {
-                    groupListener.onRequestToJoinDeclined(groupId,groupName,decliner,reason)
+                    groupListener.onRequestToJoinDeclined(groupId,groupName,decliner,reason, applicant)
                 } catch (e: Exception) {
                     e.printStackTrace()
                 }
             }
         }
     }
+
 
     override fun onInvitationAccepted(groupId: String?, invitee: String?, reason: String?) {
         chatGroupChangeListener.let {
@@ -638,11 +678,11 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
         }
     }
 
-    override fun onMemberJoined(groupId: String?, member: String?) {
+    override fun onMembersJoined(groupId: String?, members:List<String>) {
         chatGroupChangeListener.let {
             for (groupListener in it) {
                 try {
-                    groupListener.onMemberJoined(groupId,member)
+                    groupListener.onMembersJoined(groupId,members)
                 } catch (e: Exception) {
                     e.printStackTrace()
                 }
@@ -650,11 +690,11 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
         }
     }
 
-    override fun onMemberExited(groupId: String?, member: String?) {
+    override fun onMembersExited(groupId: String?, members: List<String>) {
         chatGroupChangeListener.let {
             for (groupListener in it) {
                 try {
-                    groupListener.onMemberExited(groupId,member)
+                    groupListener.onMembersExited(groupId,members)
                 } catch (e: Exception) {
                     e.printStackTrace()
                 }
@@ -720,24 +760,6 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
             for (groupListener in it) {
                 try {
                     groupListener.onGroupMemberAttributeChanged(groupId, userId, attribute, from)
-                } catch (e: Exception) {
-                    e.printStackTrace()
-                }
-            }
-        }
-    }
-
-    override fun onRequestToJoinDeclined(
-        groupId: String?,
-        groupName: String?,
-        decliner: String?,
-        reason: String?,
-        applicant: String?
-    ) {
-        chatGroupChangeListener.let {
-            for (groupListener in it) {
-                try {
-                    groupListener.onRequestToJoinDeclined(groupId, groupName, decliner, reason, applicant)
                 } catch (e: Exception) {
                     e.printStackTrace()
                 }
@@ -820,12 +842,11 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
         }
     }
 
-    /**  ConversationListener  */
-    override fun onConversationUpdate() {
-        chatConversationListener.let {
-            for (conversationListener in it) {
+    override fun onContactInfoUpdate(contact: Contact?) {
+        chatContactListener.let {
+            for (contactListener in it) {
                 try {
-                    conversationListener.onConversationUpdate()
+                    contactListener.onContactInfoUpdate(contact)
                 } catch (e: Exception) {
                     e.printStackTrace()
                 }
@@ -833,11 +854,66 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
         }
     }
 
-    override fun onConversationRead(from: String?, to: String?) {
+    /**  EMUserInfoManagerListener  */
+    override fun onSelfUserInfoUpdate(userInfo: ChatUserInfo?) {
+        userInfo?.let { updateUserInfoCache(listOf(it)) }
+    }
+
+    override fun onUserInfoUpdate(userInfoList: MutableList<ChatUserInfo>?) {
+        userInfoList?.let { updateUserInfoCache(it) }
+    }
+
+    /**
+     * Update the user info cache with the user attributes synced by the SDK,
+     * then notify the UI to refresh the avatar and nickname.
+     */
+    private fun updateUserInfoCache(userInfoList: List<ChatUserInfo>) {
+        CoroutineScope(Dispatchers.IO).launch {
+            val profiles = userInfoList.map { info ->
+                info.parse().toProfile().apply {
+                    // The remark is not part of the user attributes, keep the cached one.
+                    if (remark.isNullOrEmpty()) {
+                        remark = ChatUIKitClient.getCache().getSdkUser(info.userId)?.remark
+                    }
+                }
+            }
+            if (profiles.isNotEmpty()) {
+                ChatUIKitClient.getCache().updateSdkUsers(profiles)
+                notifyDataChanged(ChatUIKitEvent.TYPE.CONTACT)
+                notifyDataChanged(ChatUIKitEvent.TYPE.CONVERSATION)
+            }
+        }
+    }
+
+    private fun postDataSyncState(
+        type: DataSyncType?,
+        state: ChatUIKitDataSyncEvent.STATE,
+        errorCode: Int? = null,
+    ) {
+        if (type == null || type == DataSyncType.NONE) return
+        ChatUIKitClient.getContext()?.let { context ->
+            ChatUIKitFlowBus
+                .withStick<ChatUIKitDataSyncEvent>(ChatUIKitDataSyncEvent.eventKey(type))
+                .post(context.mainScope(), ChatUIKitDataSyncEvent(type, state, errorCode))
+        }
+    }
+
+    private fun notifyDataChanged(type: ChatUIKitEvent.TYPE) {
+        ChatUIKitClient.getContext()?.let { context ->
+            ChatUIKitFlowBus.with<ChatUIKitEvent>(ChatUIKitEvent.EVENT.UPDATE + type)
+                .post(
+                    context.mainScope(),
+                    ChatUIKitEvent(ChatUIKitEvent.EVENT.UPDATE.name, type),
+                )
+        }
+    }
+
+    /**  ConversationListener  */
+    override fun onConversationUpdate() {
         chatConversationListener.let {
             for (conversationListener in it) {
                 try {
-                    conversationListener.onConversationRead(from, to)
+                    conversationListener.onConversationUpdate()
                 } catch (e: Exception) {
                     e.printStackTrace()
                 }
@@ -873,11 +949,11 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
             }
         }
 
-        override fun onMemberJoined(roomId: String?, participant: String?) {
+        override fun onMemberJoined(roomId: String?, participant: String?, ext: String?) {
             chatRoomChangeListener.let {
                 for (chatroomListener in it) {
                     try {
-                        chatroomListener.onMemberJoined(roomId,participant)
+                        chatroomListener.onMemberJoined(roomId,participant,ext)
                     } catch (e: Exception) {
                         e.printStackTrace()
                     }
@@ -916,13 +992,12 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
 
         override fun onMuteListAdded(
             chatRoomId: String?,
-            mutes: MutableList<String>?,
-            expireTime: Long
+            muteInfo: Map<String, Long>?
         ) {
             chatRoomChangeListener.let {
                 for (chatroomListener in it) {
                     try {
-                        chatroomListener.onMuteListAdded(chatRoomId, mutes, expireTime)
+                        chatroomListener.onMuteListAdded(chatRoomId, muteInfo)
                     } catch (e: Exception) {
                         e.printStackTrace()
                     }
@@ -1146,31 +1221,29 @@ internal class ChatListenersWrapper : ChatConnectionListener, ChatMessageListene
     private fun saveDefaultContactInvitedMsg(username: String?, reason: String?){
         val useDefaultContactSystemMsg = ChatUIKitClient.getConfig()?.systemMsgConfig?.useDefaultContactSystemMsg ?: false
         if (useDefaultContactSystemMsg){
-            var isExist = false
+            if (username.isNullOrEmpty()) return
             val allRequestMessage = ChatUIKitNotificationMsgManager.getInstance().getAllNotifyMessage()
             val localContact = ChatClient.getInstance().contactManager().contactsFromLocal
-            allRequestMessage.map {msg->
-                if (msg.ext()[ChatUIKitConstant.SYSTEM_MESSAGE_FROM] == username || localContact.contains(username)){
-                    isExist = true
-                }
+            if (localContact.contains(username)) return
+
+            // 同一用户的申请只保留一条；重复申请必须替换旧消息而不是直接忽略，
+            // 否则旧消息位于已读游标之前，本次申请将永远无法产生新的未读数。
+            allRequestMessage
+                .filter { it.ext()[ChatUIKitConstant.SYSTEM_MESSAGE_FROM] == username }
+                .forEach { ChatUIKitNotificationMsgManager.getInstance().removeMessage(it) }
+
+            val ext: MutableMap<String, Any> = ChatUIKitNotificationMsgManager.getInstance().createMsgExt()
+            ext[ChatUIKitConstant.SYSTEM_MESSAGE_FROM] = username
+            reason?.let {
+                ext[ChatUIKitConstant.SYSTEM_MESSAGE_REASON] = it
             }
-            if (!isExist){
-                val ext: MutableMap<String, Any> = ChatUIKitNotificationMsgManager.getInstance().createMsgExt()
-                username?.let {
-                    ext[ChatUIKitConstant.SYSTEM_MESSAGE_FROM] = it
-                }
-                reason?.let {
-                    ext[ChatUIKitConstant.SYSTEM_MESSAGE_REASON] = it
-                }
-                ext[ChatUIKitConstant.SYSTEM_MESSAGE_STATUS] = InviteMessageStatus.BEINVITEED.name
-                ChatUIKitClient.getContext()?.let {
-                    ChatUIKitNotificationMsgManager.getInstance()
-                        .createMessage( RequestMsgHelper.getSystemMessage(it,ext), ext)
+            ext[ChatUIKitConstant.SYSTEM_MESSAGE_STATUS] = InviteMessageStatus.BEINVITEED.name
+            ChatUIKitClient.getContext()?.let {
+                ChatUIKitNotificationMsgManager.getInstance()
+                    .createMessage(RequestMsgHelper.getSystemMessage(it,ext), ext)
 
-                    ChatUIKitFlowBus.withStick<ChatUIKitEvent>(ChatUIKitEvent.EVENT.ADD.name)
-                        .post(it.mainScope(), ChatUIKitEvent(ChatUIKitEvent.EVENT.ADD.name, ChatUIKitEvent.TYPE.NOTIFY))
-
-                }
+                ChatUIKitFlowBus.withStick<ChatUIKitEvent>(ChatUIKitEvent.EVENT.ADD.name)
+                    .post(it.mainScope(), ChatUIKitEvent(ChatUIKitEvent.EVENT.ADD.name, ChatUIKitEvent.TYPE.NOTIFY))
             }
         }
     }

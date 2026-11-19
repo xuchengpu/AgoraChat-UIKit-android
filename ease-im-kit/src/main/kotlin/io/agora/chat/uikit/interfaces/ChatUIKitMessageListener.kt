@@ -1,11 +1,11 @@
 package io.agora.chat.uikit.interfaces
 
-import io.agora.chat.uikit.common.ChatGroupReadAck
 import io.agora.chat.uikit.common.ChatMessage
 import io.agora.chat.uikit.common.ChatMessageListener
 import io.agora.chat.uikit.common.ChatMessagePinInfo
 import io.agora.chat.uikit.common.ChatMessagePinOperation
 import io.agora.chat.uikit.common.ChatMessageReactionChange
+import io.agora.chat.uikit.common.ChatMessageReadReceipt
 import io.agora.chat.uikit.common.ChatRecallMessageInfo
 
 open class ChatUIKitMessageListener: ChatMessageListener {
@@ -14,11 +14,7 @@ open class ChatUIKitMessageListener: ChatMessageListener {
 
     override fun onCmdMessageReceived(messages: MutableList<ChatMessage>?) {}
 
-    override fun onMessageRead(messages: MutableList<ChatMessage>?) {}
-
-    override fun onGroupMessageRead(groupReadAcks: MutableList<ChatGroupReadAck>?) {}
-
-    override fun onReadAckForGroupMessageUpdated() {}
+    override fun onMessageReadReceipts(receipts: MutableList<ChatMessageReadReceipt>?) {}
 
     override fun onMessageDelivered(messages: MutableList<ChatMessage>?) {}
 

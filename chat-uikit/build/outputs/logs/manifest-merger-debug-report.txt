@@ -1,0 +1,65 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:2:1-21:12
+INJECTED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:2:1-21:12
+	package
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:3:5-34
+		INJECTED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:5:5-20:19
+activity#io.agora.chat.uikit.activities.EaseShowVideoActivity
+ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:6:9-70
+	android:name
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:6:19-67
+activity#io.agora.chat.uikit.activities.EaseShowNormalFileActivity
+ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:7:9-75
+	android:name
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:7:19-72
+activity#io.agora.chat.uikit.activities.EaseShowLocalVideoActivity
+ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:8:9-75
+	android:name
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:8:19-72
+activity#io.agora.chat.uikit.activities.EaseShowBigImageActivity
+ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:9:9-73
+	android:name
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:9:19-70
+activity#io.agora.chat.uikit.activities.EaseImageGridActivity
+ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:10:9-70
+	android:name
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:10:19-67
+activity#io.agora.chat.uikit.activities.EaseChatThreadActivity
+ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:11:9-14:69
+	android:screenOrientation
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:13:13-49
+	android:windowSoftInputMode
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:14:13-67
+	android:name
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:12:13-62
+activity#io.agora.chat.uikit.activities.EaseChatThreadCreateActivity
+ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:15:9-17:69
+	android:screenOrientation
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:16:13-49
+	android:windowSoftInputMode
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:17:13-67
+	android:name
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:15:19-74
+activity#io.agora.chat.uikit.activities.EaseChatThreadListActivity
+ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:18:9-75
+	android:name
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:18:19-72
+activity#io.agora.chat.uikit.activities.EaseChatHistoryActivity
+ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:19:9-108
+	android:screenOrientation
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:19:70-106
+	android:name
+		ADDED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml:19:19-69
+uses-sdk
+INJECTED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml
+INJECTED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/AndroidManifest.xml

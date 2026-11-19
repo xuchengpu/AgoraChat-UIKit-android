@@ -31,11 +31,11 @@ typealias ChatLog = io.agora.util.EMLog
 
 // Group
 typealias ChatGroup = io.agora.chat.Group
-typealias ChatGroupStyle = io.agora.chat.GroupManager.GroupStyle
 typealias ChatGroupInfo = io.agora.chat.GroupInfo
-typealias ChatGroupOptions = io.agora.chat.GroupOptions
+typealias ChatGroupConfigs = io.agora.chat.GroupConfigs
 typealias ChatShareFile = io.agora.chat.MucSharedFile
-typealias ChatGroupReadAck = io.agora.chat.GroupReadAck
+typealias ChatGroupReadReceipt = io.agora.chat.GroupReadReceipt
+typealias ChatMessageReadReceipt = io.agora.chat.ChatMessageReadReceipt
 
 //Contact
 typealias ChatContact = io.agora.chat.Contact

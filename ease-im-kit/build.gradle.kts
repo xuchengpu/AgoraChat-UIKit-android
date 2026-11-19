@@ -44,6 +44,7 @@ android {
 
 dependencies {
 
+    testImplementation("junit:junit:4.13.2")
     implementation("androidx.core:core-ktx:1.12.0")
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("com.google.android.material:material:1.9.0")
@@ -68,11 +69,13 @@ dependencies {
     // Coil: load image library
     implementation("io.coil-kt:coil:2.6.0")
     implementation("io.coil-kt:coil-gif:2.6.0")
+    // ExifInterface
+    implementation("androidx.exifinterface:exifinterface:1.3.7")
     // Refresh layout
     implementation("io.github.scwang90:refresh-layout-kernel:3.0.0-alpha")
     implementation("io.github.scwang90:refresh-header-material:3.0.0-alpha")
     // Chat SDK
-	api("io.agora.rtc:chat-sdk:1.4.0")
+	api("io.agora.rtc:chat-sdk:2.0.0")
 //    implementation(project(mapOf("path" to ":hyphenatechatsdk")))
 }
 

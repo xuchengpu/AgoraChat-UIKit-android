@@ -12,7 +12,6 @@ import io.agora.chat.uikit.common.suspends.addToBlackList
 import io.agora.chat.uikit.common.suspends.declineContactInvitation
 import io.agora.chat.uikit.common.suspends.deleteUserFromBlackList
 import io.agora.chat.uikit.common.suspends.fetchBlackListFromServer
-import io.agora.chat.uikit.common.suspends.fetchContactsFromServer
 import io.agora.chat.uikit.common.suspends.removeContact
 import io.agora.chat.uikit.model.ChatUIKitUser
 import io.agora.chat.uikit.provider.fetchUsersBySuspend
@@ -29,12 +28,10 @@ open class ChatUIKitContactListRepository(
     }
 
     /**
-     * Load server contacts.
+     * Load contacts from local. The SDK syncs contacts to the local database
+     * automatically after login (see [io.agora.chat.ChatOptions.setDataSyncType]).
      */
-    open suspend fun loadData():List<ChatUIKitUser> =
-        withContext(Dispatchers.IO){
-            chatContactManager.fetchContactsFromServer()
-        }
+    open suspend fun loadData():List<ChatUIKitUser> = loadLocalContact()
 
     /**
      * Load local contacts.

@@ -1,0 +1,808 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res"><file name="dialog_from_bottom_anim_in" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/anim/dialog_from_bottom_anim_in.xml" qualifiers="" type="anim"/><file name="message_menu_popupwindow_hidden_anim" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/anim/message_menu_popupwindow_hidden_anim.xml" qualifiers="" type="anim"/><file name="message_menu_popupwindow_show_anim" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/anim/message_menu_popupwindow_show_anim.xml" qualifiers="" type="anim"/><file name="ease_chat_extend_quote_message_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_extend_quote_message_bg.xml" qualifiers="" type="drawable"/><file name="ease_menu_popupwindow_layer_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_menu_popupwindow_layer_bg.xml" qualifiers="" type="drawable"/><file name="ease_chat_extend_menu_indicator_divider" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_extend_menu_indicator_divider.xml" qualifiers="" type="drawable"/><file name="ease_chat_bubble_send_combine_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_bubble_send_combine_bg.xml" qualifiers="" type="drawable"/><file name="ease_chat_location_bubble_receive_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_location_bubble_receive_bg.xml" qualifiers="" type="drawable"/><file name="ease_chat_location_content_send_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_location_content_send_bg.xml" qualifiers="" type="drawable"/><file name="ease_thread_region_bubble" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_thread_region_bubble.9.png" qualifiers="" type="drawable"/><file name="ease_chat_bubble_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_bubble_bg.xml" qualifiers="" type="drawable"/><file name="easy_action_pause" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/easy_action_pause.xml" qualifiers="" type="drawable"/><file name="ease_msg_video_length_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_msg_video_length_bg.xml" qualifiers="" type="drawable"/><file name="ease_chat_extend_dialog_cancel_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_extend_dialog_cancel_bg.xml" qualifiers="" type="drawable"/><file name="ease_ripple_click_gray" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_ripple_click_gray.xml" qualifiers="" type="drawable"/><file name="ease_chat_location_content_receive_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_location_content_receive_bg.xml" qualifiers="" type="drawable"/><file name="ease_chat_bubble_quote_receive_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_bubble_quote_receive_bg.xml" qualifiers="" type="drawable"/><file name="ease_bg_message_menu_popupwindow" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_bg_message_menu_popupwindow.xml" qualifiers="" type="drawable"/><file name="ease_bg_message_reaction_popupwindow" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_bg_message_reaction_popupwindow.xml" qualifiers="" type="drawable"/><file name="ease_common_tab_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_common_tab_bg.xml" qualifiers="" type="drawable"/><file name="ease_chat_extend_dialog_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_extend_dialog_bg.xml" qualifiers="" type="drawable"/><file name="ease_chatting_setmode_voice_btn" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chatting_setmode_voice_btn.xml" qualifiers="" type="drawable"/><file name="ease_chat_item_multi_selector" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_item_multi_selector.xml" qualifiers="" type="drawable"/><file name="ease_chat_bubble_receive_file_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_bubble_receive_file_bg.xml" qualifiers="" type="drawable"/><file name="ease_unread_dot" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_unread_dot.9.png" qualifiers="" type="drawable"/><file name="ease_chat_location_bubble_send_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_location_bubble_send_bg.xml" qualifiers="" type="drawable"/><file name="ease_chat_takepic_selector" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_takepic_selector.xml" qualifiers="" type="drawable"/><file name="ease_chatfile_row_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chatfile_row_bg.xml" qualifiers="" type="drawable"/><file name="ease_divider_video_list" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_divider_video_list.xml" qualifiers="" type="drawable"/><file name="ease_live_message_input_bg_shape" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_live_message_input_bg_shape.xml" qualifiers="" type="drawable"/><file name="ease_shape_gray_99000000_radius_12" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_shape_gray_99000000_radius_12.xml" qualifiers="" type="drawable"/><file name="ease_chat_image_selector" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_image_selector.xml" qualifiers="" type="drawable"/><file name="ease_chat_voice_unread_icon" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_voice_unread_icon.xml" qualifiers="" type="drawable"/><file name="ease_unread_count_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_unread_count_bg.xml" qualifiers="" type="drawable"/><file name="ease_chat_send_btn_selector" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_send_btn_selector.xml" qualifiers="" type="drawable"/><file name="ease_bg_message_menu_reaction_popupwindow" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_bg_message_menu_reaction_popupwindow.xml" qualifiers="" type="drawable"/><file name="ease_btn_blue_normal_shape" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_btn_blue_normal_shape.xml" qualifiers="" type="drawable"/><file name="voice_to_icon" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/voice_to_icon.xml" qualifiers="" type="drawable"/><file name="ease_btn_blue_pressed_shape" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_btn_blue_pressed_shape.xml" qualifiers="" type="drawable"/><file name="ease_live_message_bg_shape" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_live_message_bg_shape.xml" qualifiers="" type="drawable"/><file name="ease_chat_bubble_send_bg_has_top" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_bubble_send_bg_has_top.xml" qualifiers="" type="drawable"/><file name="ease_recording_hint_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_recording_hint_bg.xml" qualifiers="" type="drawable"/><file name="ease_chat_row_history_bubble_file_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_row_history_bubble_file_bg.xml" qualifiers="" type="drawable"/><file name="ease_default_group_avatar" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_default_group_avatar.xml" qualifiers="" type="drawable"/><file name="ease_live_message_input_tip_bg_shape" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_live_message_input_tip_bg_shape.xml" qualifiers="" type="drawable"/><file name="ease_live_unread_message_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_live_unread_message_bg.xml" qualifiers="" type="drawable"/><file name="ease_bg_take_video" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_bg_take_video.xml" qualifiers="" type="drawable"/><file name="em_chat_video_selector" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/em_chat_video_selector.xml" qualifiers="" type="drawable"/><file name="ease_chat_bubble_send_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_bubble_send_bg.xml" qualifiers="" type="drawable"/><file name="ease_chat_loading_progress_bar" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_loading_progress_bar.xml" qualifiers="" type="drawable"/><file name="voice_from_icon" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/voice_from_icon.xml" qualifiers="" type="drawable"/><file name="ease_chat_input_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_input_bg.xml" qualifiers="" type="drawable"/><file name="ease_unread_dot_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_unread_dot_bg.xml" qualifiers="" type="drawable"/><file name="ease_conversation_top_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_conversation_top_bg.xml" qualifiers="" type="drawable"/><file name="ease_btn_cancel_normal_shape" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_btn_cancel_normal_shape.xml" qualifiers="" type="drawable"/><file name="ease_bg_expand_icon_popupwindow" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_bg_expand_icon_popupwindow.xml" qualifiers="" type="drawable"/><file name="ease_chatting_setmode_keyboard_btn" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chatting_setmode_keyboard_btn.xml" qualifiers="" type="drawable"/><file name="ease_msg_state_failed_resend" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_msg_state_failed_resend.xml" qualifiers="" type="drawable"/><file name="ease_selector_chat_menu_extend_indicator" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_selector_chat_menu_extend_indicator.xml" qualifiers="" type="drawable"/><file name="easy_action_play" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/easy_action_play.xml" qualifiers="" type="drawable"/><file name="ease_bg_menu_popupwindow" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_bg_menu_popupwindow.xml" qualifiers="" type="drawable"/><file name="ease_type_select_btn" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_type_select_btn.xml" qualifiers="" type="drawable"/><file name="ease_chat_bubble_quote_send_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_bubble_quote_send_bg.xml" qualifiers="" type="drawable"/><file name="ease_live_input_cursor_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_live_input_cursor_bg.xml" qualifiers="" type="drawable"/><file name="ease_bg_chat_top_extend_background" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_bg_chat_top_extend_background.xml" qualifiers="" type="drawable"/><file name="ease_conversation_item_selected" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_conversation_item_selected.xml" qualifiers="" type="drawable"/><file name="ease_btn_cancel_bj" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_btn_cancel_bj.xml" qualifiers="" type="drawable"/><file name="ease_btn_cancel_pressed_shape" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_btn_cancel_pressed_shape.xml" qualifiers="" type="drawable"/><file name="ease_chat_bubble_receive_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_bubble_receive_bg.xml" qualifiers="" type="drawable"/><file name="ease_msg_unread" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_msg_unread.xml" qualifiers="" type="drawable"/><file name="ease_btn_blue_selector" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_btn_blue_selector.xml" qualifiers="" type="drawable"/><file name="em_chat_file_selector" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/em_chat_file_selector.xml" qualifiers="" type="drawable"/><file name="ease_chat_press_speak_btn" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_press_speak_btn.xml" qualifiers="" type="drawable"/><file name="ease_chat_bubble_receive_bg_has_top" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_bubble_receive_bg_has_top.xml" qualifiers="" type="drawable"/><file name="ease_send_message_et_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_send_message_et_bg.xml" qualifiers="" type="drawable"/><file name="ease_chat_video_mask_to" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_video_mask_to.9.png" qualifiers="" type="drawable"/><file name="ease_chat_bubble_send_file_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_chat_bubble_send_file_bg.xml" qualifiers="" type="drawable"/><file name="ease_selector_gray_or_blue" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_selector_gray_or_blue.xml" qualifiers="" type="drawable"/><file name="ease_create_thread_input_bg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable/ease_create_thread_input_bg.xml" qualifiers="" type="drawable"/><file name="ease_widget_reaction_received_layout" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_widget_reaction_received_layout.xml" qualifiers="" type="layout"/><file name="ease_chat_menu_item" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_chat_menu_item.xml" qualifiers="" type="layout"/><file name="ease_choose_griditem" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_choose_griditem.xml" qualifiers="" type="layout"/><file name="ease_activity_show_local_video" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_activity_show_local_video.xml" qualifiers="" type="layout"/><file name="ease_layout_no_data_show_nothing" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_no_data_show_nothing.xml" qualifiers="" type="layout"/><file name="ease_scroll_tab_item" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_scroll_tab_item.xml" qualifiers="" type="layout"/><file name="ease_row_sent_quote_layout" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_sent_quote_layout.xml" qualifiers="" type="layout"/><file name="easy_include_controls" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/easy_include_controls.xml" qualifiers="" type="layout"/><file name="ease_layout_message_reaction_popupwindow" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_message_reaction_popupwindow.xml" qualifiers="" type="layout"/><file name="ease_expression_gridview" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_expression_gridview.xml" qualifiers="" type="layout"/><file name="ease_widget_voice_recorder" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_widget_voice_recorder.xml" qualifiers="" type="layout"/><file name="ease_widget_chat_input_menu_container" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_widget_chat_input_menu_container.xml" qualifiers="" type="layout"/><file name="ease_activity_thread_create" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_activity_thread_create.xml" qualifiers="" type="layout"/><file name="ease_live_chat_room_messages" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_live_chat_room_messages.xml" qualifiers="" type="layout"/><file name="ease_row_reaction_popupwindow" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_reaction_popupwindow.xml" qualifiers="" type="layout"/><file name="ease_layout_menu_popupwindow" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_menu_popupwindow.xml" qualifiers="" type="layout"/><file name="ease_activity_show_file" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_activity_show_file.xml" qualifiers="" type="layout"/><file name="ease_item_thread_chat_header" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_item_thread_chat_header.xml" qualifiers="" type="layout"/><file name="ease_widget_emojicon_tab_bar" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_widget_emojicon_tab_bar.xml" qualifiers="" type="layout"/><file name="ease_activity_fragment" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_activity_fragment.xml" qualifiers="" type="layout"/><file name="ease_widget_chat_quote" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_widget_chat_quote.xml" qualifiers="" type="layout"/><file name="ease_row_received_quote_layout" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_received_quote_layout.xml" qualifiers="" type="layout"/><file name="ease_layout_item_menu_popupwindow" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_item_menu_popupwindow.xml" qualifiers="" type="layout"/><file name="ease_row_history_message" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_history_message.xml" qualifiers="" type="layout"/><file name="ease_layout_bubble_combine" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_bubble_combine.xml" qualifiers="" type="layout"/><file name="ease_layout_default_no_data" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_default_no_data.xml" qualifiers="" type="layout"/><file name="ease_row_expression" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_expression.xml" qualifiers="" type="layout"/><file name="ease_activity_thread_chat" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_activity_thread_chat.xml" qualifiers="" type="layout"/><file name="ease_live_room_msgs_item" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_live_room_msgs_item.xml" qualifiers="" type="layout"/><file name="ease_row_big_expression" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_big_expression.xml" qualifiers="" type="layout"/><file name="ease_showvideo_activity" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_showvideo_activity.xml" qualifiers="" type="layout"/><file name="ease_row_history_picture" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_history_picture.xml" qualifiers="" type="layout"/><file name="ease_row_received_location" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_received_location.xml" qualifiers="" type="layout"/><file name="ease_row_received_combine" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_received_combine.xml" qualifiers="" type="layout"/><file name="ease_row_sent_bigexpression" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_sent_bigexpression.xml" qualifiers="" type="layout"/><file name="ease_fragment_conversations" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_fragment_conversations.xml" qualifiers="" type="layout"/><file name="ease_row_received_picture" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_received_picture.xml" qualifiers="" type="layout"/><file name="ease_row_reaction" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_reaction.xml" qualifiers="" type="layout"/><file name="ease_layout_chat_thread_region" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_chat_thread_region.xml" qualifiers="" type="layout"/><file name="ease_fragment_thread_list" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_fragment_thread_list.xml" qualifiers="" type="layout"/><file name="ease_widget_reaction_sender_layout" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_widget_reaction_sender_layout.xml" qualifiers="" type="layout"/><file name="ease_layout_chat" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_chat.xml" qualifiers="" type="layout"/><file name="ease_row_received_message" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_received_message.xml" qualifiers="" type="layout"/><file name="ease_item_thread_chat_header_no_parent_message" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_item_thread_chat_header_no_parent_message.xml" qualifiers="" type="layout"/><file name="ease_row_history_combine" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_history_combine.xml" qualifiers="" type="layout"/><file name="ease_row_history_bigexpression" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_history_bigexpression.xml" qualifiers="" type="layout"/><file name="ease_layout_menu_reactions" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_menu_reactions.xml" qualifiers="" type="layout"/><file name="ease_row_history_file" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_history_file.xml" qualifiers="" type="layout"/><file name="ease_layout_chat_extend_menu" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_chat_extend_menu.xml" qualifiers="" type="layout"/><file name="ease_row_received_bigexpression" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_received_bigexpression.xml" qualifiers="" type="layout"/><file name="ease_dialog_chat_extend_menu" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_dialog_chat_extend_menu.xml" qualifiers="" type="layout"/><file name="ease_item_row_thread_list" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_item_row_thread_list.xml" qualifiers="" type="layout"/><file name="ease_chat_menu_item_horizontal" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_chat_menu_item_horizontal.xml" qualifiers="" type="layout"/><file name="ease_row_sent_location" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_sent_location.xml" qualifiers="" type="layout"/><file name="ease_row_sent_video" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_sent_video.xml" qualifiers="" type="layout"/><file name="ease_layout_item_reaction_popupwindow" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_item_reaction_popupwindow.xml" qualifiers="" type="layout"/><file name="ease_layout_chat_thread_parent_msg" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_chat_thread_parent_msg.xml" qualifiers="" type="layout"/><file name="ease_activity_image_grid" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_activity_image_grid.xml" qualifiers="" type="layout"/><file name="ease_row_history_location" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_history_location.xml" qualifiers="" type="layout"/><file name="ease_row_history_video" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_history_video.xml" qualifiers="" type="layout"/><file name="ease_row_sent_combine" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_sent_combine.xml" qualifiers="" type="layout"/><file name="ease_layout_item_menu_popupwindow_horizontal" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_item_menu_popupwindow_horizontal.xml" qualifiers="" type="layout"/><file name="ease_row_sent_file" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_sent_file.xml" qualifiers="" type="layout"/><file name="ease_layout_default_no_conversation_data" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_default_no_conversation_data.xml" qualifiers="" type="layout"/><file name="ease_row_sent_message" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_sent_message.xml" qualifiers="" type="layout"/><file name="ease_row_received_voice" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_received_voice.xml" qualifiers="" type="layout"/><file name="ease_conversation_list" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_conversation_list.xml" qualifiers="" type="layout"/><file name="ease_row_sent_picture" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_sent_picture.xml" qualifiers="" type="layout"/><file name="ease_chat_row_history_quote_layout" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_chat_row_history_quote_layout.xml" qualifiers="" type="layout"/><file name="ease_widget_emojicon" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_widget_emojicon.xml" qualifiers="" type="layout"/><file name="ease_layout_chat_history" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_chat_history.xml" qualifiers="" type="layout"/><file name="ease_chat_message_list" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_chat_message_list.xml" qualifiers="" type="layout"/><file name="ease_widget_chat_primary_menu" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_widget_chat_primary_menu.xml" qualifiers="" type="layout"/><file name="ease_fragment_chat_history" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_fragment_chat_history.xml" qualifiers="" type="layout"/><file name="ease_image_grid_fragment" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_image_grid_fragment.xml" qualifiers="" type="layout"/><file name="ease_dialog_message_edit" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_dialog_message_edit.xml" qualifiers="" type="layout"/><file name="ease_row_unsent_message" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_unsent_message.xml" qualifiers="" type="layout"/><file name="ease_chat_extend_indicator_item" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_chat_extend_indicator_item.xml" qualifiers="" type="layout"/><file name="ease_layout_row_thread_notify" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_row_thread_notify.xml" qualifiers="" type="layout"/><file name="ease_widget_title_bar" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_widget_title_bar.xml" qualifiers="" type="layout"/><file name="ease_dialog_message_edit_fail" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_dialog_message_edit_fail.xml" qualifiers="" type="layout"/><file name="ease_layout_item_message_menu_popupwindow" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_item_message_menu_popupwindow.xml" qualifiers="" type="layout"/><file name="ease_row_received_file" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_received_file.xml" qualifiers="" type="layout"/><file name="ease_row_reaction_user_info" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_reaction_user_info.xml" qualifiers="" type="layout"/><file name="ease_activity_show_big_image" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_activity_show_big_image.xml" qualifiers="" type="layout"/><file name="ease_fragment_create_thread" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_fragment_create_thread.xml" qualifiers="" type="layout"/><file name="ease_item_row_chat_history" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_item_row_chat_history.xml" qualifiers="" type="layout"/><file name="ease_layout_item_message_reaction_popupwindow" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_item_message_reaction_popupwindow.xml" qualifiers="" type="layout"/><file name="ease_widget_reaction_user_list_layout" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_widget_reaction_user_list_layout.xml" qualifiers="" type="layout"/><file name="ease_row_received_video" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_received_video.xml" qualifiers="" type="layout"/><file name="ease_chat_messages_multi_select" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_chat_messages_multi_select.xml" qualifiers="" type="layout"/><file name="ease_activity_thread_list" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_activity_thread_list.xml" qualifiers="" type="layout"/><file name="ease_alert_dialog" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_alert_dialog.xml" qualifiers="" type="layout"/><file name="ease_layout_message_menu_popupwindow" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_layout_message_menu_popupwindow.xml" qualifiers="" type="layout"/><file name="ease_row_history_voice" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_history_voice.xml" qualifiers="" type="layout"/><file name="ease_fragment_chat_list" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_fragment_chat_list.xml" qualifiers="" type="layout"/><file name="presence_view" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/presence_view.xml" qualifiers="" type="layout"/><file name="ease_row_sent_voice" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/layout/ease_row_sent_voice.xml" qualifiers="" type="layout"/><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/easy_attrs.xml" qualifiers=""><declare-styleable name="EasyVideoPlayer">
+        
+        <attr format="string" name="easy_source"/>
+        
+        <attr format="reference" name="easy_playDrawable"/>
+        
+        <attr format="reference" name="easy_pauseDrawable"/>
+        
+        <attr format="boolean" name="easy_hideControlsOnPlay"/>
+        
+        <attr format="boolean" name="easy_autoPlay"/>
+        
+        <attr format="boolean" name="easy_disableControls"/>
+        
+        <attr format="color" name="easy_themeColor"/>
+        
+        <attr format="boolean" name="easy_autoFullscreen"/>
+        
+        <attr format="boolean" name="easy_loop"/>
+    </declare-styleable></file><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/ease_configures.xml" qualifiers=""><bool name="ease_enable_send_channel_ack">true</bool><integer name="ease_input_edit_text_max_lines">4</integer><bool name="ease_input_show_send_button">false</bool><bool name="ease_enable_message_reply">true</bool><bool name="ease_enable_message_combine">true</bool><bool name="ease_enable_message_modify">true</bool></file><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/ease_live_strings.xml" qualifiers=""><string name="ease_live_message_member_add">Joined</string><string name="ease_live_unread_message_tip">%1$d New Messages</string></file><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/styles.xml" qualifiers=""/><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/ease_dimens.xml" qualifiers=""><dimen name="ease_toolbar_title_size">18sp</dimen><dimen name="ease_toolbar_title_right_size">16sp</dimen><dimen name="ease_common_title_bar_height">44dp</dimen><dimen name="ease_toolbar_sub_title_size">12sp</dimen><dimen name="ease_margin_chat_activity">10dp</dimen><dimen name="ease_chat_avatar_margin">15dp</dimen><dimen name="ease_chat_bubble_margin_avatar">10dp</dimen><dimen name="ease_chat_ack_margin_bubble">5dp</dimen><dimen name="ease_msg_status_icon_margin_bubble">8dp</dimen><dimen name="ease_msg_status_icon_margin_bottom_bubble">8dp</dimen><dimen name="ease_msg_file_bubble_default_width">254dp</dimen><dimen name="ease_chat_row_quote_margin_end">15dp</dimen><dimen name="ease_chat_nick_margin_left">12dp</dimen><dimen name="ease_chat_nick_text_size">13sp</dimen><dimen name="ease_chat_file_icon_size">50dp</dimen><dimen name="ease_chat_file_icon_margin">8dp</dimen><dimen name="ease_chat_file_bubble_min_height">70dp</dimen><dimen name="ease_image_thumbnail_size">100dp</dimen><dimen name="ease_image_thumbnail_spacing">1dp</dimen><dimen name="ease_chat_primary_menu_icon_size">36dp</dimen><dimen name="ease_chat_primary_menu_more_icon_size">36dp</dimen><dimen name="ease_chat_primary_menu_send_icon_height_size">30dp</dimen><dimen name="ease_chat_image_corner_radius">8dp</dimen><dimen name="ease_chat_primary_margin_right">16dp</dimen><dimen name="ease_chat_text_min_height">22dp</dimen><dimen name="ease_chat_avatar_size">28dp</dimen><dimen name="ease_size_normal">14sp</dimen><dimen name="ease_chat_thread_region_icon_margin_left">2dp</dimen><dimen name="ease_chat_thread_region_icon_size">20dp</dimen><dimen name="ease_chat_thread_region_go_icon_size">16dp</dimen><dimen name="ease_chat_thread_region_avatar_size">14dp</dimen><dimen name="ease_chat_thread_region_name_text_size">14sp</dimen><dimen name="ease_chat_thread_region_msg_count_text_size">14sp</dimen><dimen name="ease_chat_thread_region_sender_text_size">12sp</dimen><dimen name="ease_chat_thread_region_msg_text_size">12sp</dimen><dimen name="ease_chat_thread_region_time_text_size">12sp</dimen><dimen name="ease_no_parent_message_text_size">16sp</dimen><dimen name="ease_chat_bubble_margin_12">12dp</dimen><dimen name="ease_chat_unsent_text_size">12sp</dimen></file><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/ease_attrs.xml" qualifiers=""><declare-styleable name="EaseTitleBar">
+        
+        <attr format="reference|string" name="titleBarTitle"/>
+        <attr format="enum" name="titleBarTitleTextStyle">
+            <enum name="normal" value="0"/>
+            <enum name="bold" value="1"/>
+            <enum name="italic" value="2"/>
+        </attr>
+        <attr format="reference|string" name="titleBarSubTitle"/>
+        <attr format="reference" name="titleBarLeftImage"/>
+        <attr format="reference" name="titleBarRightImage"/>
+        <attr format="reference|string" name="titleBarRightTitle"/>
+        <attr format="reference|color" name="titleBarRightTextColor"/>
+        
+        <attr format="reference|color" name="titleBarArrowColor"/>
+        
+        <attr format="reference" name="titleBarMenuResource"/>
+        <attr format="boolean" name="titleBarDisplayHomeAsUpEnabled"/>
+        
+        <attr format="boolean" name="titleBarRightVisible"/>
+        
+        <attr format="enum" name="titleBarTitlePosition">
+            <enum name="center" value="0"/>
+            <enum name="left" value="1"/>
+            <enum name="right" value="2"/>
+        </attr>
+        
+        <attr format="dimension" name="titleBarTitleTextSize"/>
+        
+        <attr format="reference|color" name="titleBarTitleTextColor"/>
+        
+        <attr format="dimension" name="titleBarSubTitleTextSize"/>
+        
+        <attr format="reference|color" name="titleBarSubTitleTextColor"/>
+        
+        <attr format="boolean" name="titleBarSubTitleVisible"/>
+        
+        <attr format="reference" name="titleBarIcon"/>
+        
+        <attr format="reference|dimension" name="titleBarIconSize"/>
+        
+        <attr format="boolean" name="titleBarUnreadIconVisible"/>
+    </declare-styleable><declare-styleable name="EaseImageView">
+        <attr format="color" name="ease_border_color"/>
+        <attr format="dimension" name="ease_border_width"/>
+        <attr format="integer" name="ease_press_alpha"/>
+        <attr format="color" name="ease_press_color"/>
+        <attr format="dimension" name="ease_radius"/>
+        <attr format="enum" name="ease_shape_type">
+            <enum name="none" value="0"/>
+            <enum name="round" value="1"/>
+            <enum name="rectangle" value="2"/>
+        </attr>
+    </declare-styleable><declare-styleable name="EaseChatExtendMenu">
+        <attr format="integer" name="numColumns"/>
+        <attr format="integer" name="numRows"/>
+    </declare-styleable><declare-styleable name="EaseEmojiconMenu">
+        <attr format="integer" name="bigEmojiconRows"/>
+        <attr format="integer" name="emojiconColumns"/>
+    </declare-styleable><declare-styleable name="EaseChatInputMenu">
+        <attr format="integer" name="chat_extend_menu_num_columns"/>
+        <attr format="dimension" name="chat_extend_menu_vertical_spacing"/>
+    </declare-styleable><declare-styleable name="EaseChatMessageList">
+        <attr format="reference" name="msgListMyBubbleBackground"/>
+        <attr format="reference" name="msgListOtherBubbleBackground"/>
+        <attr format="boolean" name="msgListShowUserAvatar"/>
+        <attr format="boolean" name="msgListShowUserNick"/>
+    </declare-styleable><declare-styleable name="EaseConversationListLayout">
+        <attr format="dimension" name="ease_con_item_title_text_size"/>
+        <attr format="reference|color" name="ease_con_item_title_text_color"/>
+        <attr format="dimension" name="ease_con_item_content_text_size"/>
+        <attr format="reference|color" name="ease_con_item_content_text_color"/>
+        <attr format="dimension" name="ease_con_item_date_text_size"/>
+        <attr format="reference|color" name="ease_con_item_date_text_color"/>
+        <attr format="dimension" name="ease_con_item_mention_text_size"/>
+        <attr format="reference|color" name="ease_con_item_mention_text_color"/>
+        
+        <attr format="dimension" name="ease_con_item_avatar_size"/>
+        
+        <attr format="enum" name="ease_con_item_avatar_shape_type">
+            <enum name="none" value="0"/>
+            <enum name="round" value="1"/>
+            <enum name="rectangle" value="2"/>
+        </attr>
+        
+        <attr format="dimension" name="ease_con_item_avatar_radius"/>
+        
+        <attr format="dimension" name="ease_con_item_avatar_border_width"/>
+        
+        <attr format="reference|color" name="ease_con_item_avatar_border_color"/>
+        
+        <attr format="dimension" name="ease_con_item_height"/>
+        <attr format="reference|color" name="ease_con_item_background"/>
+        <attr format="enum" name="ease_con_item_unread_dot_position">
+            <enum name="left" value="0"/>
+            <enum name="right" value="1"/>
+        </attr>
+        <attr format="enum" name="ease_con_item_unread_style">
+            <enum name="num" value="0"/>
+            <enum name="dot" value="1"/>
+        </attr>
+    </declare-styleable><declare-styleable name="EaseContactListLayout">
+        <attr format="dimension" name="ease_contact_item_title_text_size"/>
+        <attr format="reference|color" name="ease_contact_item_title_text_color"/>
+        <attr format="dimension" name="ease_contact_item_header_text_size"/>
+        <attr format="reference|color" name="ease_contact_item_header_text_color"/>
+        <attr format="reference|color" name="ease_contact_item_header_background"/>
+        
+        <attr format="reference" name="ease_contact_item_avatar_default_src"/>
+        
+        <attr format="dimension" name="ease_contact_item_avatar_size"/>
+        
+        <attr format="enum" name="ease_contact_item_avatar_shape_type">
+            <enum name="none" value="0"/>
+            <enum name="round" value="1"/>
+            <enum name="rectangle" value="2"/>
+        </attr>
+        
+        <attr format="dimension" name="ease_contact_item_avatar_radius"/>
+        
+        <attr format="dimension" name="ease_contact_item_avatar_border_width"/>
+        
+        <attr format="reference|color" name="ease_contact_item_avatar_border_color"/>
+        <attr format="dimension" name="ease_contact_item_height"/>
+        <attr format="reference|color" name="ease_contact_item_background"/>
+    </declare-styleable><declare-styleable name="EaseChatMessageListLayout">
+        
+        <attr format="dimension" name="ease_chat_item_text_size"/>
+        
+        <attr format="reference|color" name="ease_chat_item_text_color"/>
+        
+        <attr format="dimension" name="ease_chat_item_min_height"/>
+        
+        <attr format="dimension" name="ease_chat_item_time_text_size"/>
+        
+        <attr format="reference|color" name="ease_chat_item_time_text_color"/>
+        
+        <attr format="reference|color" name="ease_chat_item_time_background"/>
+        
+        <attr format="reference" name="ease_chat_item_avatar_default_src"/>
+        
+        
+        <attr format="enum" name="ease_chat_item_avatar_shape_type">
+            <enum name="none" value="0"/>
+            <enum name="round" value="1"/>
+            <enum name="rectangle" value="2"/>
+        </attr>
+        
+        <attr format="reference|color" name="ease_chat_item_receiver_background"/>
+        <attr format="reference|color" name="ease_chat_item_sender_background"/>
+        
+        <attr format="boolean" name="ease_chat_item_show_nickname"/>
+        
+        <attr format="enum" name="ease_chat_item_show_type">
+            <enum name="normal" value="0"/>
+            <enum name="left" value="1"/>
+            <enum name="right" value="2"/>
+        </attr>
+    </declare-styleable><declare-styleable name="EaseChatReactionView">
+        
+        <attr format="boolean" name="ease_chat_item_sender"/>
+    </declare-styleable><declare-styleable name="EaseChatRowThreadRegion">
+        <attr format="reference" name="thread_region_label"/>
+        <attr format="reference|string" name="thread_region_title"/>
+        <attr format="reference|string" name="thread_region_msg_count"/>
+        <attr format="reference" name="thread_region_right_icon"/>
+        <attr format="reference" name="thread_region_user_src"/>
+        <attr format="reference|string" name="thread_region_content"/>
+        <attr format="reference|string" name="thread_region_time"/>
+    </declare-styleable><declare-styleable name="EaseChatQuoteView">
+        
+        <attr format="boolean" name="ease_chat_quote_sender"/>
+        <attr format="boolean" name="ease_chat_quote_is_history"/>
+    </declare-styleable></file><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/ease_strings.xml" qualifiers=""><string name="ease_location_recv">[%1$s location]</string><string name="ease_location_prefix">[My location]</string><string name="ease_location">[Location]</string><string name="ease_picture">[Image]</string><string name="ease_video">[Video]</string><string name="ease_file">[File]</string><string name="ease_voice">[Audio]</string><string name="ease_emoji">[Emoji]</string><string name="ease_thread">[Thread]</string><string name="ease_custom">[Custom message]</string><string name="ease_combine">[Chat history]</string><string name="ease_voice_prefix">[Audio]</string><string name="ease_dynamic_expression">[Animoji]</string><string name="ease_list_no_data_text">No data</string><string name="ease_all_members">All</string><string name="ease_action_thread">Create Thread</string><string name="ease_action_reply">Reply</string><string name="ease_action_copy">Copy</string><string name="ease_action_forward">Forward</string><string name="ease_action_recall">Recall</string><string name="ease_action_delete">Delete</string><string name="ease_action_unsent">Unsend</string><string name="ease_action_quote">Quote</string><string name="ease_action_edit">Edit</string><string name="ease_action_select">Select</string><string name="ease_conversation_menu_make_read">Make read</string><string name="ease_conversation_menu_make_top">Sticky on Top</string><string name="ease_conversation_menu_cancel_top">Unsticky</string><string name="ease_conversation_menu_delete">Delete</string><string name="ease_conversation_delete_item_fail">Delete failed!</string><string name="ease_list_no_conversation_data_text">No data</string><string name="ease_conversation_default_title">Chats</string><string name="ease_chat_were_mentioned">[Someone@You]</string><string name="ease_chat_were_mentioned_all">[@All]</string><string name="ease_chat_were_not_send_msg">[Draft]</string><string name="ease_msg_recall_by_self">You recalled a message</string><string name="ease_msg_recall_by_user">%1$s recalled a message</string><string name="ease_not_download">Not download:</string><string name="ease_text_ack_msg">Read</string><string name="ease_text_delivered_msg">Delivered</string><string name="ease_group_ack_read_count">%1$d read</string><string name="ease_custom_message">Custom message: %1$s</string><string name="ease_have_uploaded">Uploaded</string><string name="ease_have_downloaded">Downloaded</string><string name="ease_did_not_download">Not downloaded</string><string name="ease_attach_smile">Emojis</string><string name="ease_attach_picture">Album</string><string name="ease_attach_take_pic">Camera</string><string name="ease_attach_location">Location</string><string name="ease_attach_video">Videos</string><string name="ease_attach_file">Files</string><string name="ease_button_pushtotalk">Hold to talk</string><string name="ease_button_pushtotalk_pressed">Release to send message</string><string name="ease_button_send">Send</string><string name="ease_recording_without_permission">No Recording permission</string><string name="ease_recording_time_is_too_short">Speech too short</string><string name="ease_send_failure_please">Failed to send message, please check the server connection.</string><string name="ease_send_voice_need_sdcard_support">You need an SD card to send voice messages</string><string name="ease_move_up_to_cancel">Swipe up to cancel sending</string><string name="ease_release_to_cancel">Release to cancel sending</string><string name="ease_send_fail">Failed to send message</string><string name="ease_recoding_fail">Recording failed, please try again!</string><string name="ease_resend">Resend</string><string name="ease_confirm_resend">Are you sure you want to resend this message?</string><string name="ease_delete_voice">Delete audio</string><string name="ease_delete_video">Delete video</string><string name="ease_is_download_voice_click_later">Downloading audio, click when done.</string><string name="ease_chat_unknown_type">Unsupported message type</string><string name="ease_prompt">Note</string><string name="ease_cancel">Cancel</string><string name="ease_ok">OK</string><string name="ease_loading">Loading…</string><string name="ease_is_down_please_wait">Downloading video, please wait.</string><string name="ease_image_expired">Image expired</string><string name="ease_video_expired">Video expired</string><string name="ease_downwaiting">Downloading file, please wait.</string><string name="ease_failed_to_download_file">Failed to download file:</string><string name="ease_file_expired">File expired:</string><string name="ease_download_the_pictures">Downloading image: 0%</string><string name="ease_download_the_pictures_new">Downloading image:</string><string name="ease_title_image_grid">Camera and Video</string><string name="ease_take_video_capture">Shoot video</string><string name="ease_presence_online">Online</string><string name="ease_presence_busy">Busy</string><string name="ease_presence_do_not_disturb">Do Not Disturb</string><string name="ease_presence_leave">Away</string><string name="ease_presence_offline">Offline</string><string name="ease_presence_custom">Custom Status</string><string name="ease_presence_status">Status</string><string name="ease_presence_done">Done</string><string name="action_reaction">Reactions</string><string name="ease_number_ninety_nine_more">99+</string><string name="ease_number_point_ninety_nine_more">··· 99+</string><string name="ease_number_more">··· %1$d</string><string name="ease_thread_create_mentions">Send a message to start a thread in this Group Chat.</string><string name="ease_thread_create_title">New Thread</string><string name="ease_thread_create_input_hint">Thread Name</string><string name="ease_thread_create_parent_msg_from_parent">Original message from Group Chat.</string><string name="ease_thread_started_by_user">Started by %1$s</string><string name="ease_thread_list_admin_title">All Threads</string><string name="ease_thread_list_member_title">Joined Threads</string><string name="ease_thread_list_sub_title"># %1$s</string><string name="ease_start_a_thread">Started a Thread:</string><string name="ease_join_the_thread">Join the thread</string><string name="ease_thread_region_no_message">No Messages.</string><string name="ease_no_parent_message">Sorry, the original message can\'t be loaded</string><string name="group_change_owner">%1$s becomes the new Group Owner</string><string name="group_change_name">You named Group %1$s</string><string name="ease_error_message_not_exist">Message does not exist</string><string name="ease_quote_message_not_exist">Quoted content does not exist</string><string name="ease_chat_inputmenu_quote_reply_to">Replying to</string><string name="ease_combine_default">Chat history</string><string name="ease_combine_compatible_default">The version is low and unable to display the content.</string><string name="ease_message_edit">Message Edit</string><string name="ease_message_edited">Message Edited</string><string name="ease_fail_to_edit">Fail to edit</string><string name="ease_message_unread_count_max">99+</string></file><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/ease_colors.xml" qualifiers=""><color name="red">#ffff0000</color><color name="white">#feffffff</color><color name="black">#ff000000</color><color name="transparent">@android:color/transparent</color><color name="gray">#ffe9e9e9</color><color name="blue">#FF5A5DD0</color><color name="color_alert">#FF14CC</color><color name="color_divider">#fff2f2f2</color><color name="color_conversation_title">#005FFF</color><color name="color_chat_receive">#F2F2F2</color><color name="color_download_video">#fcfcfc</color><color name="ease_gray_normal">#666667</color><color name="ease_btn_gray_normal">#c0c0c0</color><color name="ease_color_brand">#ff04aef0</color><color name="ease_toolbar_color_title">@color/black</color><color name="ease_toolbar_color_title_right">@color/black</color><color name="ease_toolbar_color_sub_title">#ff999999</color><color name="ease_conversation_color_item_name">#0D0D0D</color><color name="ease_conversation_color_item_mention">#005FFF</color><color name="ease_conversation_color_item_message">#666666</color><color name="ease_conversation_color_item_time">#666666</color><color name="ease_btn_blue_normal">#1e90ff</color><color name="ease_btn_blue_pressed">#0066FF</color><color name="ease_chat_receive_bg_color">@color/color_chat_receive</color><color name="ease_chat_send_bg_start_color">#9728EF</color><color name="ease_chat_send_bg_end_color">#234AFC</color><color name="ease_msg_send_message_color">@color/white</color><color name="ease_msg_name_color">#999999</color><color name="ease_msg_file_name_color">#000000</color><color name="ease_msg_file_size_color">#666666</color><color name="ease_msg_text_timestamp_color">#999999</color><color name="ease_emojicon_tab_selected">#D9D9D9</color><color name="ease_emojicon_tab_nomal">#ffffff</color><color name="ease_btn_gray_pressed_status">#b5b5b6</color><color name="ease_btn_gray_pressed">#666667</color><color name="ease_dialog_chat_extend_cancel">#037BFD</color><color name="ease_message_unsend_menu_txt">#FF14CC</color><color name="ease_chat_thread_region_name_color">@color/black</color><color name="ease_chat_thread_region_msg_count_color">#154DFE</color><color name="ease_chat_thread_region_sender_name_color">@color/black</color><color name="ease_chat_thread_region_msg_user_color">#000000</color><color name="ease_chat_thread_region_msg_content_color">#4D4D4D</color><color name="ease_chat_thread_region_no_message_color">#999999</color><color name="ease_chat_thread_region_time_color">#999999</color><color name="ease_chat_parent_region_owner_color">#4D4D4D</color><color name="ease_edit_line_color">#E6E6E6</color><color name="ease_chat_top_extend_text_color">#808080</color><color name="ease_chat_top_extend_text_name_color">#000000</color><color name="ease_chat_top_extend_background_color">#f5f5f5</color><color name="ease_chat_bubble_quote_bg_color">#ebebeb</color><color name="ease_chat_quote_message_sender_text_color">#4d4d4d</color><color name="ease_chat_item_bg_dark">#FFE6E6E6</color><color name="ease_chat_extend_quote_message_bg_color">#E6E6E6</color><color name="ease_chat_row_combine_summary_text_color">#666666</color><color name="ease_chat_row_history_message_content_link_text_color">#005FFF</color><color name="ease_color_blue_005fff">#005fff</color><color name="ease_color_gray_cccccc">#cccccc</color><color name="ease_color_gray_999999">#999999</color><color name="ease_color_gray_99000000">#99000000</color><color name="ease_color_gray_f9fafa">#f9fafa</color><color name="ease_chat_row_combine_sender_summary_text_color">#E6E6E6</color><color name="ease_chat_row_text_name_color">#000000</color></file><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/ease_ids.xml" qualifiers=""><item name="action_chat_reply" type="id"/><item name="action_chat_copy" type="id"/><item name="action_chat_delete" type="id"/><item name="action_chat_recall" type="id"/><item name="action_chat_unsent" type="id"/><item name="action_chat_quote" type="id"/><item name="action_chat_select" type="id"/><item name="action_chat_edit" type="id"/><item name="action_chat_thread" type="id"/><item name="action_chat_long_click" type="id"/><item name="action_con_make_read" type="id"/><item name="action_con_make_top" type="id"/><item name="action_con_cancel_top" type="id"/><item name="action_con_delete" type="id"/><item name="extend_item_take_picture" type="id"/><item name="extend_item_picture" type="id"/><item name="extend_item_location" type="id"/><item name="extend_item_video" type="id"/><item name="extend_item_file" type="id"/></file><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/easy_strings.xml" qualifiers=""/><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/easy_ids.xml" qualifiers=""><item name="btnPlayPause" type="id"/></file><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/ease_arrays.xml" qualifiers=""><string-array name="side_bar_array">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+        <item>I</item>
+        <item>J</item>
+        <item>K</item>
+        <item>L</item>
+        <item>M</item>
+        <item>N</item>
+        <item>O</item>
+        <item>P</item>
+        <item>Q</item>
+        <item>R</item>
+        <item>S</item>
+        <item>T</item>
+        <item>U</item>
+        <item>V</item>
+        <item>W</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>Z</item>
+        <item>#</item>
+    </string-array><array name="ease_apk_file_suffix">
+        <item>.apk</item>
+    </array><array name="ease_audio_file_suffix">
+        <item>.mp3</item>
+        <item>.au</item>
+        <item>.awb</item>
+        <item>.snd</item>
+        <item>.mid</item>
+        <item>.rmi</item>
+        <item>.aif</item>
+        <item>.aifc</item>
+        <item>.aiff</item>
+        <item>.als</item>
+        <item>.m3u</item>
+        <item>.ra</item>
+        <item>.ram</item>
+        <item>.wav</item>
+        <item>.wma</item>
+        <item>.es</item>
+        <item>.esl</item>
+        <item>.it</item>
+        <item>.itz</item>
+        <item>.m15</item>
+        <item>.m3u</item>
+        <item>.m3url</item>
+        <item>.ma1</item>
+        <item>.ma2</item>
+        <item>.ma3</item>
+        <item>.ma5</item>
+    </array><array name="ease_excel_file_suffix">
+        <item>.xla</item>
+        <item>.xlc</item>
+        <item>.xlm</item>
+        <item>.xls</item>
+        <item>.xlt</item>
+        <item>.xlw</item>
+        <item>.xlsx</item>
+    </array><array name="ease_file_file_suffix">
+        <item>.txt</item>
+        <item>.log</item>
+        <item>.html</item>
+        <item>.stm</item>
+        <item>.uls</item>
+        <item>.bas</item>
+        <item>.c</item>
+        <item>.h</item>
+        <item>.rtx</item>
+        <item>.sct</item>
+        <item>.tsv</item>
+        <item>.htt</item>
+        <item>.htc</item>
+        <item>.etx</item>
+        <item>.vcf</item>
+    </array><array name="ease_image_file_suffix">
+        <item>.bmp</item>
+        <item>.cod</item>
+        <item>.gif</item>
+        <item>.ief</item>
+        <item>.jpe</item>
+        <item>.jpeg</item>
+        <item>.jpg</item>
+        <item>.jfif</item>
+        <item>.svg</item>
+        <item>.tif</item>
+        <item>.tiff</item>
+        <item>.ras</item>
+        <item>.ico</item>
+        <item>.pbm</item>
+        <item>.pgm</item>
+        <item>.png</item>
+        <item>.pnm</item>
+        <item>.ppm</item>
+        <item>.xbm</item>
+        <item>.xpm</item>
+        <item>.xwd</item>
+        <item>.rgb</item>
+    </array><array name="ease_key_file_suffix">
+        <item>.key</item>
+    </array><array name="ease_numbers_file_suffix">
+        <item>.numbers</item>
+    </array><array name="ease_other_file_suffix">
+        <item>.doc</item>
+        <item>.dot</item>
+        <item>.xla</item>
+        <item>.xlc</item>
+        <item>.xlm</item>
+        <item>.xls</item>
+        <item>.xlt</item>
+        <item>.xlw</item>
+        <item>.gif</item>
+        <item>.jpe</item>
+        <item>.jpeg</item>
+        <item>.jpg</item>
+    </array><array name="ease_pages_file_suffix">
+        <item>.pages</item>
+    </array><array name="ease_pdf_file_suffix">
+        <item>.pdf</item>
+    </array><array name="ease_ppt_file_suffix">
+        <item>.ppt</item>
+        <item>.pptx</item>
+    </array><array name="ease_video_file_suffix">
+        <item>.rmvb</item>
+        <item>.avi</item>
+        <item>.mp4</item>
+        <item>.mp2</item>
+        <item>.mpa</item>
+        <item>.mpe</item>
+        <item>.mpeg</item>
+        <item>.mpg</item>
+        <item>.mpv2</item>
+        <item>.mpg4</item>
+        <item>.mov</item>
+        <item>.mng</item>
+        <item>.movie</item>
+        <item>.qt</item>
+        <item>.lsf</item>
+        <item>.lsx</item>
+        <item>.asf</item>
+        <item>.asr</item>
+        <item>.asx</item>
+        <item>.avi</item>
+        <item>.wmv</item>
+        <item>.3gp</item>
+        <item>.fvi</item>
+        <item>.pvx</item>
+        <item>.rv</item>
+        <item>.vdo</item>
+        <item>.viv</item>
+        <item>.vivo</item>
+        <item>.wm</item>
+        <item>.wmx</item>
+        <item>.wv</item>
+        <item>.wvx</item>
+    </array><array name="ease_word_file_suffix">
+        <item>.doc</item>
+        <item>.dot</item>
+        <item>.docx</item>
+    </array><array name="ease_chat_image_margin_include_thread">
+        <item>12</item>
+        <item>12</item>
+        <item>12</item>
+        <item>0</item>
+    </array></file><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/ease_style.xml" qualifiers=""><style name="Toolbar.PopupTheme" parent="ThemeOverlay.AppCompat.Light">
+        <item name="android:textColor">@color/black</item>
+        <item name="overlapAnchor">false</item>
+    </style><style name="chat_text_date_style">
+        <item name="android:padding">2dp</item>
+        <item name="android:paddingTop">2dip</item>
+        <item name="android:paddingBottom">2dip</item>
+        <item name="android:paddingLeft">12dip</item>
+        <item name="android:paddingRight">12dip</item>
+        <item name="android:textColor">@color/ease_msg_text_timestamp_color</item>
+        <item name="android:textSize">12sp</item>
+        
+    </style><style name="chat_text_name_style">
+        <item name="android:textColor">#818181</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:gravity">center</item>
+    </style><style name="chat_text_send_status_style">
+        <item name="android:textColor">#818181</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginBottom">@dimen/ease_msg_status_icon_margin_bottom_bubble</item>
+        <item name="android:layout_marginEnd">@dimen/ease_msg_status_icon_margin_bubble</item>
+    </style><style name="chat_location_content_style">
+        <item name="android:minHeight">50dp</item>
+        <item name="android:gravity">center|left</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+        <item name="android:paddingLeft">6dp</item>
+        <item name="android:paddingRight">6dp</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:background">@color/white</item>
+    </style><style name="chat_content_date_style">
+        <item name="android:minHeight">50dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+        <item name="android:background">#bfbfbf</item>
+    </style><style name="ease_row_sent_iv_fail_style">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:layout_marginRight">@dimen/ease_msg_status_icon_margin_bubble</item>
+        <item name="android:clickable">true</item>
+        <item name="android:src">@drawable/ease_msg_state_failed_resend</item>
+        <item name="android:visibility">invisible</item>
+    </style><style name="ease_row_sent_iv_userhead_style">
+        <item name="android:layout_width">@dimen/ease_chat_avatar_size</item>
+        <item name="android:layout_height">@dimen/ease_chat_avatar_size</item>
+        <item name="android:layout_alignParentRight">true</item>
+        <item name="android:layout_alignParentBottom">true</item>
+        <item name="android:layout_marginRight">@dimen/ease_chat_avatar_margin</item>
+        <item name="android:src">@drawable/ease_default_avatar</item>
+        <item name="android:scaleType">fitXY</item>
+        <item name="android:visibility">visible</item>
+    </style><style name="ease_row_radio_select_style">
+        <item name="android:layout_width">28dp</item>
+        <item name="android:layout_height">28dp</item>
+        <item name="android:layout_marginStart">5dp</item>
+        <item name="android:background">@drawable/ease_chat_item_multi_selector</item>
+        <item name="android:button">@null</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:clickable">false</item>
+    </style><style name="ease_row_receive_iv_userhead_style">
+        <item name="android:layout_width">@dimen/ease_chat_avatar_size</item>
+        <item name="android:layout_height">@dimen/ease_chat_avatar_size</item>
+        <item name="android:layout_alignParentLeft">true</item>
+        <item name="android:layout_alignParentBottom">true</item>
+        <item name="android:layout_marginLeft">5dp</item>
+        <item name="android:src">@drawable/ease_default_avatar</item>
+        <item name="android:scaleType">fitXY</item>
+    </style><style name="ease_chat_input_button_size">
+        <item name="android:layout_width">36dp</item>
+        <item name="android:layout_height">36dp</item>
+    </style><style name="ease_msg_text_file_name">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:ellipsize">middle</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:textColor">@color/ease_msg_file_name_color</item>
+        <item name="android:textSize">16sp</item>
+    </style><style name="dialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style><style name="dialog_from_bottom_anim">
+        <item name="android:windowEnterAnimation">@anim/dialog_from_bottom_anim_in</item>
+        
+    </style><style name="message_menu_popup_window_anim_style">
+        <item name="android:windowEnterAnimation">@anim/message_menu_popupwindow_show_anim</item>
+        <item name="android:windowExitAnimation">@anim/message_menu_popupwindow_hidden_anim</item>
+    </style><style name="bubble_inner_start_top_end_margin">
+        <item name="android:layout_marginStart">@dimen/ease_chat_bubble_margin_12</item>
+        <item name="android:layout_marginEnd">@dimen/ease_chat_bubble_margin_12</item>
+        <item name="android:layout_marginTop">@dimen/ease_chat_bubble_margin_12</item>
+    </style><style name="ease_chat_row_text_content_style">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:autoLink">web</item>
+        <item name="android:gravity">center|start</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+        <item name="android:maxWidth">225.0dip</item>
+        <item name="android:minHeight">@dimen/ease_chat_text_min_height</item>
+        <item name="android:textColor">#ff000000</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:layout_marginStart">@dimen/ease_chat_bubble_margin_12</item>
+        <item name="android:layout_marginEnd">@dimen/ease_chat_bubble_margin_12</item>
+        <item name="android:layout_marginTop">@dimen/ease_chat_bubble_margin_12</item>
+    </style><style name="bubble_inner_start_bottom_end_margin">
+        <item name="android:layout_marginStart">@dimen/ease_chat_bubble_margin_12</item>
+        <item name="android:layout_marginEnd">@dimen/ease_chat_bubble_margin_12</item>
+        <item name="android:layout_marginBottom">@dimen/ease_chat_bubble_margin_12</item>
+    </style><style name="Dialog.Light" parent="Theme.AppCompat.Light.Dialog">
+        <item name="colorAccent">#005FFF</item>
+    </style><style name="ease_editText_Underline">
+        <item name="colorControlNormal">@color/ease_edit_line_color</item>
+        <item name="colorControlActivated">@color/ease_edit_line_color</item>
+    </style><style name="chat_quote_message_text_name_style">
+        <item name="android:textColor">@color/ease_chat_quote_message_sender_text_color</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:gravity">start|center_vertical</item>
+    </style><style name="ease_chat_messages_multi_select_menu_style">
+        <item name="android:layout_width">52dp</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:layout_marginBottom">2dp</item>
+        <item name="android:padding">8dp</item>
+    </style><style name="ease_chat_row_history_iv_userhead_style">
+        <item name="android:layout_width">@dimen/ease_chat_avatar_size</item>
+        <item name="android:layout_height">@dimen/ease_chat_avatar_size</item>
+        <item name="android:layout_marginStart">16dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:layout_marginBottom">18dp</item>
+        <item name="android:src">@drawable/ease_default_avatar</item>
+        <item name="android:scaleType">fitXY</item>
+    </style><style name="ease_chat_row_history_text_date_style">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">2dp</item>
+        <item name="android:paddingTop">2dip</item>
+        <item name="android:paddingBottom">2dip</item>
+        <item name="android:paddingLeft">12dip</item>
+        <item name="android:paddingRight">12dip</item>
+        <item name="android:layout_marginEnd">14dp</item>
+        <item name="android:textColor">@color/ease_msg_text_timestamp_color</item>
+        <item name="android:textSize">12sp</item>
+        
+    </style><style name="ease_chat_row_history_text_name_style">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">#999999</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginStart">@dimen/ease_chat_nick_margin_left</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:textSize">@dimen/ease_chat_nick_text_size</item>
+        <item name="android:layout_marginBottom">5dp</item>
+    </style><style name="ease_chat_row_history_bubble_style">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style><style name="ease_chat_row_history_file_text_file_name_style">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:ellipsize">middle</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:textColor">@color/ease_msg_file_name_color</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:layout_marginStart">10dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:paddingEnd">8dp</item>
+    </style><style name="ease_chat_row_history_message_content_style">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginEnd">16dp</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:layout_marginBottom">9dp</item>
+        <item name="android:autoLink">web</item>
+        <item name="android:gravity">center|start</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+        <item name="android:minHeight">@dimen/ease_chat_text_min_height</item>
+        <item name="android:textColor">#ff000000</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColorLink">@color/ease_chat_row_history_message_content_link_text_color</item>
+    </style><style name="ease_chat_row_quote_message_text_style">
+        <item name="android:textColor">#808080</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:gravity">start|center_vertical</item>
+    </style><style name="ease_chat_row_text_summary_style" parent="ease_chat_row_text_content_style">
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:textColor">@color/ease_chat_row_combine_summary_text_color</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:maxLines">4</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:autoLink">none</item>
+    </style><style name="ease_chat_row_text_name_style" parent="chat_text_name_style">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">@dimen/ease_chat_nick_margin_left</item>
+        <item name="android:textSize">@dimen/ease_chat_nick_text_size</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:layout_marginBottom">5dp</item>
+    </style><style name="ease_chat_row_sent_text_name_style" parent="ease_chat_row_text_name_style">
+        <item name="android:layout_marginEnd">@dimen/ease_chat_nick_margin_left</item>
+        <item name="android:textColor">@color/ease_msg_name_color</item>
+    </style><style name="ease_chat_row_reaction_style">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:layout_marginTop">-4dp</item>
+    </style></file><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/ease_live_attrs.xml" qualifiers=""><declare-styleable name="EaseChatRoomMessagesView">
+        <attr format="dimension" name="ease_live_input_edit_margin_bottom"/>
+        <attr format="dimension" name="ease_live_input_edit_margin_end"/>
+        <attr format="dimension" name="ease_live_message_list_margin_end"/>
+        <attr format="reference|color" name="ease_live_message_list_background"/>
+        <attr format="reference|color" name="ease_live_message_item_text_color"/>
+        <attr format="dimension" name="ease_live_message_item_text_size"/>
+        <attr format="reference|color" name="ease_live_message_item_bubbles_background"/>
+        <attr format="reference|color" name="ease_live_message_nickname_text_color"/>
+        <attr format="dimension" name="ease_live_message_nickname_text_size"/>
+        <attr format="boolean" name="ease_live_message_show_nickname"/>
+        <attr format="boolean" name="ease_live_message_show_avatar"/>
+        <attr format="enum" name="ease_live_message_avatar_shape_type">
+            <enum name="none" value="0"/>
+            <enum name="round" value="1"/>
+            <enum name="rectangle" value="2"/>
+        </attr>
+    </declare-styleable></file><file path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/values/refs.xml" qualifiers=""/><file name="live_moderator" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xhdpi/live_moderator.png" qualifiers="xhdpi-v4" type="drawable"/><file name="ease_live_member_join_welcome" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xhdpi/ease_live_member_join_welcome.png" qualifiers="xhdpi-v4" type="drawable"/><file name="live_streamer" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xhdpi/live_streamer.png" qualifiers="xhdpi-v4" type="drawable"/><file name="ease_default_expression" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xhdpi/ease_default_expression.png" qualifiers="xhdpi-v4" type="drawable"/><file name="ease_loading_progress" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xhdpi/ease_loading_progress.png" qualifiers="xhdpi-v4" type="drawable"/><file name="em_chat_file_pressed" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/em_chat_file_pressed.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_menu_recall" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_menu_recall.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_image_pressed" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_image_pressed.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_menu_edit" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_menu_edit.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_menu_forward" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_menu_forward.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_type_select_btn_pressed" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_type_select_btn_pressed.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_dot_emojicon_selected" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_dot_emojicon_selected.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_live_unread_message_icon" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_live_unread_message_icon.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_quote_combine" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_quote_combine.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_default_avatar" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_default_avatar.webp" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_thread_icon_small" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_thread_icon_small.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_quote_default_video" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_quote_default_video.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chatting_setmode_keyboard_btn_pressed" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chatting_setmode_keyboard_btn_pressed.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_presence_leave" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_presence_leave.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_thread_icon_large" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_thread_icon_large.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_msg_status_read" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_msg_status_read.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_menu_cancel_select" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_menu_cancel_select.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_menu_copy" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_menu_copy.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_type_select_btn_nor" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_type_select_btn_nor.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_delete_expression" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_delete_expression.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_video_play_small_for_quote" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_video_play_small_for_quote.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_conversation_muted" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_conversation_muted.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_presence_custom" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_presence_custom.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_system_nofinication" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_system_nofinication.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_quote_default_image" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_quote_default_image.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_file" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_file.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="live_moderator" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/live_moderator.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chatting_biaoqing_btn_normal" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chatting_biaoqing_btn_normal.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_presence_offline" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_presence_offline.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_image_normal" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_image_normal.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_emoji_backspace" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_emoji_backspace.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_menu_unsent" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_menu_unsent.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="em_chat_file_normal" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/em_chat_file_normal.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_msg_state_fail_resend_pressed" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_msg_state_fail_resend_pressed.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_presence_arrow_left" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_presence_arrow_left.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_quote_message_attachment" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_quote_message_attachment.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_record_icon" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_record_icon.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_multi_selected" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_multi_selected.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_msg_status_sent" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_msg_status_sent.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_quote_message_bigemoji" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_quote_message_bigemoji.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_multi_no_select" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_multi_no_select.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_live_member_join_welcome" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_live_member_join_welcome.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_mark_in_circle" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_mark_in_circle.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_menu_select" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_menu_select.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_video_play_btn_small_nor" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_video_play_btn_small_nor.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_inputmenu_quote_cancel_icon" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_inputmenu_quote_cancel_icon.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_menu_thread" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_menu_thread.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_go_blue" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_go_blue.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chatting_setmode_keyboard_btn_normal" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chatting_setmode_keyboard_btn_normal.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_menu_reply" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_menu_reply.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_takepic_normal" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_takepic_normal.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chatting_setmode_voice_btn_normal" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chatting_setmode_voice_btn_normal.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_takepic_pressed" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_takepic_pressed.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_msg_state_fail_resend" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_msg_state_fail_resend.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="em_chat_video_normal" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/em_chat_video_normal.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="live_streamer" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/live_streamer.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_quote_file" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_quote_file.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_record_cancel" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_record_cancel.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_dot_emojicon_unselected" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_dot_emojicon_unselected.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_row_history_file_icon" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_row_history_file_icon.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_menu_location" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_menu_location.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_record_animate_04" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_record_animate_04.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_icon_no_conversation" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_icon_no_conversation.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_quote_message_thread" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_quote_message_thread.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_presence_busy" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_presence_busy.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_quote_text_link" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_quote_text_link.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_thread_icon_medium" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_thread_icon_medium.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_msg_status_received" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_msg_status_received.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_default_group_avatar" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_default_group_avatar.webp" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_location" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_location.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chatting_setmode_voice_btn_pressed" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chatting_setmode_voice_btn_pressed.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_presence_do_not_disturb" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_presence_do_not_disturb.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_presence_online" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_presence_online.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_record_animate_02" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_record_animate_02.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_fail_gray" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_fail_gray.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_video_triangle_in_circle" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_video_triangle_in_circle.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_loading_progress" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_loading_progress.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_conversation_sticky" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_conversation_sticky.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_default_chatroom_avatar" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_default_chatroom_avatar.webp" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_emoji_send" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_emoji_send.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_record_animate_03" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_record_animate_03.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chat_item_menu_delete" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chat_item_menu_delete.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_record_animate_01" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_record_animate_01.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="em_chat_video_pressed" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/em_chat_video_pressed.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ease_chatting_biaoqing_btn_enable" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxhdpi/ease_chatting_biaoqing_btn_enable.png" qualifiers="xxhdpi-v4" type="drawable"/><file name="ee_14" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_14.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_28" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_28.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_44" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_44.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_6" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_6.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_7" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_7.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_45" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_45.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_29" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_29.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_15" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_15.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_17" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_17.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_47" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_47.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_5" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_5.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_chatfrom_voice_playing" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_chatfrom_voice_playing.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_4" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_4.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_46" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_46.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_16" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_16.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_default_image" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_default_image.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_12" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_12.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_42" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_42.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_mm_title_back" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_mm_title_back.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_1" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_1.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_43" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_43.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_13" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_13.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_11" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_11.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_41" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_41.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_3" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_3.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_2" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_2.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_40" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_40.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_10" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_10.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_33" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_33.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_27" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_27.png" qualifiers="hdpi-v4" type="drawable"/><file name="live_moderator" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/live_moderator.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_video_download_btn_nor" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_video_download_btn_nor.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_26" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_26.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_32" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_32.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_24" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_24.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_30" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_30.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_18" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_18.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_actionbar_camera_icon" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_actionbar_camera_icon.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_empty_photo" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_empty_photo.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_19" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_19.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_31" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_31.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_25" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_25.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_21" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_21.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_35" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_35.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_chatto_voice_playing_f1" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_chatto_voice_playing_f1.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_chatfrom_voice_playing_f1" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_chatfrom_voice_playing_f1.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_34" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_34.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_20" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_20.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_8" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_8.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_36" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_36.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_22" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_22.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_chatto_voice_playing_f2" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_chatto_voice_playing_f2.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_chatfrom_voice_playing_f2" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_chatfrom_voice_playing_f2.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_chatfrom_voice_playing_f3" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_chatfrom_voice_playing_f3.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_chatto_voice_playing_f3" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_chatto_voice_playing_f3.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_23" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_23.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_37" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_37.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_9" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_9.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_4" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_4.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_12" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_12.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_reaction_more" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_reaction_more.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_chatto_voice_playing" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_chatto_voice_playing.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_live_member_join_welcome" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_live_member_join_welcome.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_13" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_13.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_5" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_5.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_7" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_7.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_11" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_11.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_39" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_39.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_more" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_more.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_38" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_38.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_10" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_10.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_6" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_6.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_2" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_2.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_28" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_28.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_14" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_14.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_15" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_15.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_29" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_29.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_3" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_3.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_1" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_1.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_17" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_17.png" qualifiers="hdpi-v4" type="drawable"/><file name="live_streamer" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/live_streamer.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_16" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_16.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_35" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_35.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_21" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_21.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_20" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_20.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_34" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_34.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_22" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_22.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_23" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_23.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_27" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_27.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_33" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_33.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_9" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_9.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_loading_progress" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_loading_progress.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_8" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_8.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_32" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_32.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_26" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_26.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_18" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_18.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_30" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_30.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_24" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_24.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_48" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_48.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_slidetab_bg_press" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ease_slidetab_bg_press.9.png" qualifiers="hdpi-v4" type="drawable"/><file name="emoji_49" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/emoji_49.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_25" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_25.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_31" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_31.png" qualifiers="hdpi-v4" type="drawable"/><file name="ee_19" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-hdpi/ee_19.png" qualifiers="hdpi-v4" type="drawable"/><file name="ease_ripple_click_gray" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-v21/ease_ripple_click_gray.xml" qualifiers="v21" type="drawable"/><file name="live_moderator" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxxhdpi/live_moderator.png" qualifiers="xxxhdpi-v4" type="drawable"/><file name="ease_live_member_join_welcome" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxxhdpi/ease_live_member_join_welcome.png" qualifiers="xxxhdpi-v4" type="drawable"/><file name="live_streamer" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxxhdpi/live_streamer.png" qualifiers="xxxhdpi-v4" type="drawable"/><file name="ease_loading_progress" path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/main/res/drawable-xxxhdpi/ease_loading_progress.png" qualifiers="xxxhdpi-v4" type="drawable"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/build/generated/res/resValues/debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/xuchengpu/Desktop/Project/huanxin/publish/4.16.2/agora/AgoraChat-UIKit-android/chat-uikit/build/generated/res/resValues/debug"/></dataSet><mergedItems><configuration qualifiers=""><declare-styleable name="EaseImageView">
+        <attr format="color" name="ease_border_color"/>
+        <attr format="dimension" name="ease_border_width"/>
+        <attr format="integer" name="ease_press_alpha"/>
+        <attr format="color" name="ease_press_color"/>
+        <attr format="dimension" name="ease_radius"/>
+        <attr format="enum" name="ease_shape_type">
+            <enum name="none" value="0"/>
+            <enum name="round" value="1"/>
+            <enum name="rectangle" value="2"/>
+        </attr>
+    </declare-styleable><declare-styleable name="EaseChatReactionView">
+        
+        <attr format="boolean" name="ease_chat_item_sender"/>
+    </declare-styleable><declare-styleable name="EaseTitleBar">
+        
+        <attr format="reference|string" name="titleBarTitle"/>
+        <attr format="enum" name="titleBarTitleTextStyle">
+            <enum name="normal" value="0"/>
+            <enum name="bold" value="1"/>
+            <enum name="italic" value="2"/>
+        </attr>
+        <attr format="reference|string" name="titleBarSubTitle"/>
+        <attr format="reference" name="titleBarLeftImage"/>
+        <attr format="reference" name="titleBarRightImage"/>
+        <attr format="reference|string" name="titleBarRightTitle"/>
+        <attr format="reference|color" name="titleBarRightTextColor"/>
+        
+        <attr format="reference|color" name="titleBarArrowColor"/>
+        
+        <attr format="reference" name="titleBarMenuResource"/>
+        <attr format="boolean" name="titleBarDisplayHomeAsUpEnabled"/>
+        
+        <attr format="boolean" name="titleBarRightVisible"/>
+        
+        <attr format="enum" name="titleBarTitlePosition">
+            <enum name="center" value="0"/>
+            <enum name="left" value="1"/>
+            <enum name="right" value="2"/>
+        </attr>
+        
+        <attr format="dimension" name="titleBarTitleTextSize"/>
+        
+        <attr format="reference|color" name="titleBarTitleTextColor"/>
+        
+        <attr format="dimension" name="titleBarSubTitleTextSize"/>
+        
+        <attr format="reference|color" name="titleBarSubTitleTextColor"/>
+        
+        <attr format="boolean" name="titleBarSubTitleVisible"/>
+        
+        <attr format="reference" name="titleBarIcon"/>
+        
+        <attr format="reference|dimension" name="titleBarIconSize"/>
+        
+        <attr format="boolean" name="titleBarUnreadIconVisible"/>
+    </declare-styleable><declare-styleable name="EaseChatRoomMessagesView">
+        <attr format="dimension" name="ease_live_input_edit_margin_bottom"/>
+        <attr format="dimension" name="ease_live_input_edit_margin_end"/>
+        <attr format="dimension" name="ease_live_message_list_margin_end"/>
+        <attr format="reference|color" name="ease_live_message_list_background"/>
+        <attr format="reference|color" name="ease_live_message_item_text_color"/>
+        <attr format="dimension" name="ease_live_message_item_text_size"/>
+        <attr format="reference|color" name="ease_live_message_item_bubbles_background"/>
+        <attr format="reference|color" name="ease_live_message_nickname_text_color"/>
+        <attr format="dimension" name="ease_live_message_nickname_text_size"/>
+        <attr format="boolean" name="ease_live_message_show_nickname"/>
+        <attr format="boolean" name="ease_live_message_show_avatar"/>
+        <attr format="enum" name="ease_live_message_avatar_shape_type">
+            <enum name="none" value="0"/>
+            <enum name="round" value="1"/>
+            <enum name="rectangle" value="2"/>
+        </attr>
+    </declare-styleable><declare-styleable name="EasyVideoPlayer">
+        
+        <attr format="string" name="easy_source"/>
+        
+        <attr format="reference" name="easy_playDrawable"/>
+        
+        <attr format="reference" name="easy_pauseDrawable"/>
+        
+        <attr format="boolean" name="easy_hideControlsOnPlay"/>
+        
+        <attr format="boolean" name="easy_autoPlay"/>
+        
+        <attr format="boolean" name="easy_disableControls"/>
+        
+        <attr format="color" name="easy_themeColor"/>
+        
+        <attr format="boolean" name="easy_autoFullscreen"/>
+        
+        <attr format="boolean" name="easy_loop"/>
+    </declare-styleable><declare-styleable name="EaseContactListLayout">
+        <attr format="dimension" name="ease_contact_item_title_text_size"/>
+        <attr format="reference|color" name="ease_contact_item_title_text_color"/>
+        <attr format="dimension" name="ease_contact_item_header_text_size"/>
+        <attr format="reference|color" name="ease_contact_item_header_text_color"/>
+        <attr format="reference|color" name="ease_contact_item_header_background"/>
+        
+        <attr format="reference" name="ease_contact_item_avatar_default_src"/>
+        
+        <attr format="dimension" name="ease_contact_item_avatar_size"/>
+        
+        <attr format="enum" name="ease_contact_item_avatar_shape_type">
+            <enum name="none" value="0"/>
+            <enum name="round" value="1"/>
+            <enum name="rectangle" value="2"/>
+        </attr>
+        
+        <attr format="dimension" name="ease_contact_item_avatar_radius"/>
+        
+        <attr format="dimension" name="ease_contact_item_avatar_border_width"/>
+        
+        <attr format="reference|color" name="ease_contact_item_avatar_border_color"/>
+        <attr format="dimension" name="ease_contact_item_height"/>
+        <attr format="reference|color" name="ease_contact_item_background"/>
+    </declare-styleable><declare-styleable name="EaseChatRowThreadRegion">
+        <attr format="reference" name="thread_region_label"/>
+        <attr format="reference|string" name="thread_region_title"/>
+        <attr format="reference|string" name="thread_region_msg_count"/>
+        <attr format="reference" name="thread_region_right_icon"/>
+        <attr format="reference" name="thread_region_user_src"/>
+        <attr format="reference|string" name="thread_region_content"/>
+        <attr format="reference|string" name="thread_region_time"/>
+    </declare-styleable><declare-styleable name="EaseChatMessageListLayout">
+        
+        <attr format="dimension" name="ease_chat_item_text_size"/>
+        
+        <attr format="reference|color" name="ease_chat_item_text_color"/>
+        
+        <attr format="dimension" name="ease_chat_item_min_height"/>
+        
+        <attr format="dimension" name="ease_chat_item_time_text_size"/>
+        
+        <attr format="reference|color" name="ease_chat_item_time_text_color"/>
+        
+        <attr format="reference|color" name="ease_chat_item_time_background"/>
+        
+        <attr format="reference" name="ease_chat_item_avatar_default_src"/>
+        
+        
+        <attr format="enum" name="ease_chat_item_avatar_shape_type">
+            <enum name="none" value="0"/>
+            <enum name="round" value="1"/>
+            <enum name="rectangle" value="2"/>
+        </attr>
+        
+        <attr format="reference|color" name="ease_chat_item_receiver_background"/>
+        <attr format="reference|color" name="ease_chat_item_sender_background"/>
+        
+        <attr format="boolean" name="ease_chat_item_show_nickname"/>
+        
+        <attr format="enum" name="ease_chat_item_show_type">
+            <enum name="normal" value="0"/>
+            <enum name="left" value="1"/>
+            <enum name="right" value="2"/>
+        </attr>
+    </declare-styleable><declare-styleable name="EaseChatQuoteView">
+        
+        <attr format="boolean" name="ease_chat_quote_sender"/>
+        <attr format="boolean" name="ease_chat_quote_is_history"/>
+    </declare-styleable><declare-styleable name="EaseChatExtendMenu">
+        <attr format="integer" name="numColumns"/>
+        <attr format="integer" name="numRows"/>
+    </declare-styleable><declare-styleable name="EaseChatMessageList">
+        <attr format="reference" name="msgListMyBubbleBackground"/>
+        <attr format="reference" name="msgListOtherBubbleBackground"/>
+        <attr format="boolean" name="msgListShowUserAvatar"/>
+        <attr format="boolean" name="msgListShowUserNick"/>
+    </declare-styleable><declare-styleable name="EaseConversationListLayout">
+        <attr format="dimension" name="ease_con_item_title_text_size"/>
+        <attr format="reference|color" name="ease_con_item_title_text_color"/>
+        <attr format="dimension" name="ease_con_item_content_text_size"/>
+        <attr format="reference|color" name="ease_con_item_content_text_color"/>
+        <attr format="dimension" name="ease_con_item_date_text_size"/>
+        <attr format="reference|color" name="ease_con_item_date_text_color"/>
+        <attr format="dimension" name="ease_con_item_mention_text_size"/>
+        <attr format="reference|color" name="ease_con_item_mention_text_color"/>
+        
+        <attr format="dimension" name="ease_con_item_avatar_size"/>
+        
+        <attr format="enum" name="ease_con_item_avatar_shape_type">
+            <enum name="none" value="0"/>
+            <enum name="round" value="1"/>
+            <enum name="rectangle" value="2"/>
+        </attr>
+        
+        <attr format="dimension" name="ease_con_item_avatar_radius"/>
+        
+        <attr format="dimension" name="ease_con_item_avatar_border_width"/>
+        
+        <attr format="reference|color" name="ease_con_item_avatar_border_color"/>
+        
+        <attr format="dimension" name="ease_con_item_height"/>
+        <attr format="reference|color" name="ease_con_item_background"/>
+        <attr format="enum" name="ease_con_item_unread_dot_position">
+            <enum name="left" value="0"/>
+            <enum name="right" value="1"/>
+        </attr>
+        <attr format="enum" name="ease_con_item_unread_style">
+            <enum name="num" value="0"/>
+            <enum name="dot" value="1"/>
+        </attr>
+    </declare-styleable><declare-styleable name="EaseChatInputMenu">
+        <attr format="integer" name="chat_extend_menu_num_columns"/>
+        <attr format="dimension" name="chat_extend_menu_vertical_spacing"/>
+    </declare-styleable><declare-styleable name="EaseEmojiconMenu">
+        <attr format="integer" name="bigEmojiconRows"/>
+        <attr format="integer" name="emojiconColumns"/>
+    </declare-styleable></configuration></mergedItems></merger>

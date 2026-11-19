@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="io.agora.chat.uikit" >
+
+    <uses-sdk android:minSdkVersion="21" />
+
+    <application>
+        <activity android:name="io.agora.chat.uikit.activities.EaseShowVideoActivity" />
+        <activity android:name="io.agora.chat.uikit.activities.EaseShowNormalFileActivity" />
+        <activity android:name="io.agora.chat.uikit.activities.EaseShowLocalVideoActivity" />
+        <activity android:name="io.agora.chat.uikit.activities.EaseShowBigImageActivity" />
+        <activity android:name="io.agora.chat.uikit.activities.EaseImageGridActivity" />
+        <activity
+            android:name="io.agora.chat.uikit.activities.EaseChatThreadActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden|adjustResize" />
+        <activity
+            android:name="io.agora.chat.uikit.activities.EaseChatThreadCreateActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden|adjustResize" />
+        <activity android:name="io.agora.chat.uikit.activities.EaseChatThreadListActivity" />
+        <activity
+            android:name="io.agora.chat.uikit.activities.EaseChatHistoryActivity"
+            android:screenOrientation="portrait" />
+    </application>
+
+</manifest>

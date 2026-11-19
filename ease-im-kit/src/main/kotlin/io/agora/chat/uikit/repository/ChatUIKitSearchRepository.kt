@@ -1,6 +1,5 @@
 package io.agora.chat.uikit.repository
 
-import io.agora.chat.uikit.ChatUIKitClient
 import io.agora.chat.uikit.common.ChatClient
 import io.agora.chat.uikit.common.ChatContactManager
 import io.agora.chat.uikit.common.ChatConversationType
@@ -8,14 +7,13 @@ import io.agora.chat.uikit.common.ChatManager
 import io.agora.chat.uikit.common.ChatMessage
 import io.agora.chat.uikit.common.ChatSearchDirection
 import io.agora.chat.uikit.common.ChatSearchScope
+import io.agora.chat.uikit.common.extensions.getDisplayInfo
 import io.agora.chat.uikit.common.extensions.parse
 import io.agora.chat.uikit.common.suspends.searchBlockContact
 import io.agora.chat.uikit.common.suspends.searchContact
 import io.agora.chat.uikit.common.suspends.searchMessage
 import io.agora.chat.uikit.model.ChatUIKitConversation
 import io.agora.chat.uikit.model.ChatUIKitUser
-import io.agora.chat.uikit.provider.getSyncProfile
-import io.agora.chat.uikit.provider.getSyncUser
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -49,32 +47,8 @@ class ChatUIKitSearchRepository(
      */
     suspend fun searchConversation(query:String): List<ChatUIKitConversation> =
         withContext(Dispatchers.IO){
-           chatManager.allConversationsBySort.filter { it ->
-                   ChatUIKitClient.getGroupProfileProvider()?.getGroup(it.conversationId())?.let {
-                         it.name?.contains(query)
-                   } ?: kotlin.run{
-                       when(it.type) {
-                           ChatConversationType.GroupChat -> {
-                               var name = ChatUIKitClient.getGroupProfileProvider()?.getSyncProfile(it.conversationId())?.name
-                               if (name.isNullOrEmpty()) {
-                                   name = ChatClient.getInstance().groupManager().getGroup(it.conversationId())?.groupName
-                                   if (name.isNullOrEmpty()) {
-                                       name = it.conversationId()
-                                   }
-                               }
-                               name?.contains(query) ?: it.conversationId().contains(query)
-                           }
-                           ChatConversationType.ChatRoom -> {
-                               ChatClient.getInstance().chatroomManager().getChatRoom(it.conversationId())?.name?.contains(query)
-                                   ?: it.conversationId().contains(query)
-                               it.conversationId().contains(query)
-                           }
-                           else -> {
-                               val name = ChatUIKitClient.getUserProvider()?.getSyncUser(it.conversationId())?.getRemarkOrName() ?: it.conversationId()
-                               name.contains(query)
-                           }
-                       }
-                   }
+           chatManager.allConversationsBySort.filter {
+                   it.getDisplayInfo().name.contains(query) || it.conversationId().contains(query)
                }
                .map { it.parse() }
         }

@@ -2,6 +2,8 @@ package io.agora.chat.uikit
 
 import android.content.Context
 import io.agora.chat.uikit.common.ChatOptions
+import io.agora.chat.uikit.common.ChatClient
+import io.agora.chat.uikit.common.extensions.isSilentWithLegacyFallback
 import io.agora.chat.uikit.common.ChatPresence
 import io.agora.chat.uikit.common.ChatPresenceListener
 import io.agora.chat.uikit.common.ChatThreadChangeListener
@@ -67,16 +69,6 @@ object ChatUIKitClient {
 
     fun releaseGlobalListener(){
         client.releaseGlobalListener()
-    }
-
-    /**
-     * Temp for test.
-     */
-    fun login(userId: String,
-              password: String,
-              onSuccess: OnSuccess = {},
-              onError: OnError = {_,_->}) {
-        client.login(userId, password, onSuccess, onError)
     }
 
     /**
@@ -258,7 +250,8 @@ object ChatUIKitClient {
     }
 
     fun checkMutedConversationList(userId:String):Boolean{
-        return getCache().getMutedConversationList().containsKey(userId)
+        return ChatClient.getInstance().chatManager().getConversation(userId)
+            .isSilentWithLegacyFallback(userId)
     }
 
     /**

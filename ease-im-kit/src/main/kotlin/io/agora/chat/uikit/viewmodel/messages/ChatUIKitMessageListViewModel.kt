@@ -2,7 +2,6 @@ package io.agora.chat.uikit.viewmodel.messages
 
 import android.util.Log
 import androidx.lifecycle.viewModelScope
-import io.agora.chat.uikit.ChatUIKitClient
 import io.agora.chat.uikit.common.ChatClient
 import io.agora.chat.uikit.viewmodel.ChatUIKitBaseViewModel
 import io.agora.chat.uikit.common.ChatConversation
@@ -70,10 +69,6 @@ open class ChatUIKitMessageListViewModel(
                 return@launch
             }
             _conversation?.run {
-                if (ChatUIKitClient.getConfig()?.chatConfig?.showUnreadNotificationInChat == false) {
-                    // Mark all messages as read. App may be crashed, so mark all messages as read when get all messages.
-                    markAllMessagesAsRead()
-                }
                 view?.getAllMessagesSuccess(allMessages)
             }
         }

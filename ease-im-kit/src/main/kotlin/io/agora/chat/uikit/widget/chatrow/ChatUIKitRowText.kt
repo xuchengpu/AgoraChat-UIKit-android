@@ -15,6 +15,7 @@ import io.agora.chat.uikit.R
 import io.agora.chat.uikit.common.ChatClient
 import io.agora.chat.uikit.common.ChatMessageDirection
 import io.agora.chat.uikit.common.ChatTextMessageBody
+import io.agora.chat.uikit.common.ChatType
 import io.agora.chat.uikit.common.ChatUIKitConstant
 import io.agora.chat.uikit.common.extensions.addChildView
 import io.agora.chat.uikit.common.extensions.containsChild
@@ -121,23 +122,24 @@ open class ChatUIKitRowText @JvmOverloads constructor(
         super.onMessageSuccess()
 
         message?.run {
-            // Show "1 Read" if this msg is a ding-type msg.
-            if (isSend() && ChatUIKitDingMessageHelper.get().isDingMessage(this)) {
+            // Show "1 Read" if this msg is a ding-type msg. Only applies to group chat,
+            // single chat messages may also have isNeedReadReceipt set for read receipts.
+            if (isSend() && chatType == ChatType.GroupChat && ChatUIKitDingMessageHelper.get().isDingMessage(this)) {
                 ackedView?.let {
                     it.visibility = View.VISIBLE
-                    it.text = context.getString(R.string.uikit_group_ack_read_count, groupAckCount())
+                    it.text = context.getString(R.string.uikit_group_ack_read_count, readReceiptCount())
                 }
             }
             // Set ack-user list change listener.
-            ChatUIKitDingMessageHelper.get().setUserUpdateListener(this, object : ChatUIKitDingMessageHelper.IAckUserUpdateListener {
+            ChatUIKitDingMessageHelper.get().setUserUpdateListener(this, object : ChatUIKitDingMessageHelper.IReadReceiptUserUpdateListener {
                 override fun onUpdate(list: List<String>?) {
-                    onAckUserUpdate(list?.size ?: 0)
+                    onReadReceiptUserUpdate(list?.size ?: 0)
                 }
             })
         }
     }
 
-    fun onAckUserUpdate(count: Int) {
+    fun onReadReceiptUserUpdate(count: Int) {
         context.mainScope().launch {
             if (isSender) {
                 ackedView?.visibility = View.VISIBLE

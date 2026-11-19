@@ -1,5 +1,6 @@
 package io.agora.chat.uikit.interfaces
 
+import io.agora.chat.Contact
 import io.agora.chat.uikit.common.ChatContactListener
 
 open class ChatUIKitContactListener: ChatContactListener {
@@ -12,4 +13,6 @@ open class ChatUIKitContactListener: ChatContactListener {
     override fun onFriendRequestAccepted(username: String?) {}
 
     override fun onFriendRequestDeclined(username: String?) {}
+
+    override fun onContactInfoUpdate(contact: Contact?) {}
 }

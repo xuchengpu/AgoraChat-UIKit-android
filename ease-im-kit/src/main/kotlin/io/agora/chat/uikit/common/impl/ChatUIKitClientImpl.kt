@@ -21,10 +21,12 @@ import io.agora.chat.uikit.common.ChatListenersWrapper
 import io.agora.chat.uikit.common.ChatRoomChangeListener
 import io.agora.chat.uikit.common.ChatThreadChangeListener
 import io.agora.chat.uikit.common.ChatUIKitCache
+import io.agora.chat.uikit.common.ChatUserInfoType
 import io.agora.chat.uikit.common.enums.ChatUIKitCacheType
 import io.agora.chat.uikit.common.extensions.isMainProcess
 import io.agora.chat.uikit.common.helper.ChatUIKitNotifier
 import io.agora.chat.uikit.common.helper.ChatUIKitPreferenceManager
+import io.agora.chat.uikit.common.impl.ValueCallbackImpl
 import io.agora.chat.uikit.interfaces.IChatUIKitClient
 import io.agora.chat.uikit.interfaces.OnEventResultListener
 import io.agora.chat.uikit.model.ChatUIKitGroupProfile
@@ -35,6 +37,9 @@ import io.agora.chat.uikit.provider.ChatUIKitEmojiconInfoProvider
 import io.agora.chat.uikit.provider.ChatUIKitSettingsProvider
 import io.agora.chat.uikit.provider.ChatUIKitUserProfileProvider
 import java.util.concurrent.atomic.AtomicBoolean
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 
 internal class ChatUIKitClientImpl: IChatUIKitClient {
     private var isInit: AtomicBoolean = AtomicBoolean(false)
@@ -50,7 +55,7 @@ internal class ChatUIKitClientImpl: IChatUIKitClient {
     private val _notifier: ChatUIKitNotifier by lazy { ChatUIKitNotifier(context) }
     companion object {
         private const val TAG = "IChatUIKitClient"
-        private const val uiKitVersion = "4.16.0"
+        private const val uiKitVersion = "5.2.1"
     }
     override fun init(context: Context, options: ChatOptions?) {
         ChatLog.e(TAG, "UIKIt init")
@@ -80,8 +85,6 @@ internal class ChatUIKitClientImpl: IChatUIKitClient {
             chatOptions = ChatOptions().apply {
                 // change to need confirm contact invitation
                 acceptInvitationAlways = false
-                // set if need read ack
-                requireAck = true
                 // set if need delivery ack
                 requireDeliveryAck = false
             }
@@ -92,20 +95,7 @@ internal class ChatUIKitClientImpl: IChatUIKitClient {
         ChatClient.getInstance().init(context, chatOptions)
         addChatListenersWrapper()
         isInit.set(true)
-        // If auto login, should init the cache.
-        if (chatOptions.autoLogin && ChatClient.getInstance().isLoggedInBefore) {
-            cache.init()
-        }
         ChatLog.e(TAG, "UIKIt init end")
-    }
-
-    override fun login(userId: String, password: String, onSuccess: OnSuccess, onError: OnError) {
-        this.user = ChatUIKitProfile(userId)
-        ChatClient.getInstance().login(userId, password, CallbackImpl(onSuccess = {
-            cache.init()
-            cache.insertUser(user!!)
-            onSuccess.invoke()
-        }, onError))
     }
 
     override fun login(user: ChatUIKitProfile, token: String, onSuccess: OnSuccess, onError: OnError) {
@@ -113,8 +103,37 @@ internal class ChatUIKitClientImpl: IChatUIKitClient {
         ChatClient.getInstance().loginWithToken(user.id, token, CallbackImpl(onSuccess = {
             cache.init()
             cache.insertUser(user)
+            syncOwnUserInfoIfNeeded(user)
             onSuccess.invoke()
         }, onError))
+    }
+
+    /**
+     * Check the local own user attributes after login. If the profile passed by the app
+     * differs from the local one, call updateOwnInfo to sync it to the server.
+     * If no local own user attributes are found, do nothing.
+     */
+    private fun syncOwnUserInfoIfNeeded(user: ChatUIKitProfile) {
+        CoroutineScope(Dispatchers.IO).launch {
+            try {
+                val local = ChatClient.getInstance().userInfoManager().getUserInfoWithUserId(user.id)
+                    ?: return@launch
+                val name = user.name
+                val avatar = user.avatar
+                if (!name.isNullOrEmpty() && name != local.nickname) {
+                    ChatClient.getInstance().userInfoManager().updateOwnInfoByAttribute(
+                        ChatUserInfoType.NICKNAME, name, ValueCallbackImpl<String>(
+                            onSuccess = {}, onError = { _, _ -> }))
+                }
+                if (!avatar.isNullOrEmpty() && avatar != local.avatarUrl) {
+                    ChatClient.getInstance().userInfoManager().updateOwnInfoByAttribute(
+                        ChatUserInfoType.AVATAR_URL, avatar, ValueCallbackImpl<String>(
+                            onSuccess = {}, onError = { _, _ -> }))
+                }
+            } catch (e: Exception) {
+                ChatLog.e(TAG, "syncOwnUserInfoIfNeeded error: ${e.message}")
+            }
+        }
     }
 
     override fun logout(unbindDeviceToken: Boolean, onSuccess: OnSuccess, onError: OnError) {

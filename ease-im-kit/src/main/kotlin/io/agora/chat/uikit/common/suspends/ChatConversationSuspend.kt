@@ -7,6 +7,7 @@ import io.agora.chat.uikit.common.ChatMessage
 import io.agora.chat.uikit.common.ChatSearchDirection
 import io.agora.chat.uikit.common.ChatSearchScope
 import io.agora.chat.uikit.common.impl.CallbackImpl
+import io.agora.chat.uikit.common.impl.ValueCallbackImpl
 import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
 import kotlin.coroutines.suspendCoroutine
@@ -34,6 +35,7 @@ suspend fun ChatConversation.deleteMessage(messages: List<String>): Int =
  * @param maxCount
  * @param from
  * @param direction
+ * @param chatScope
  */
 suspend fun ChatConversation.searchMessage(
     keywords:String,
@@ -44,5 +46,18 @@ suspend fun ChatConversation.searchMessage(
     chatScope:ChatSearchScope
 ):List<ChatMessage> =
     suspendCoroutine { continuation ->
-        continuation.resume(searchMsgFromDB(keywords, timeStamp, maxCount, from, direction,chatScope))
+        asyncSearchMsgFromDB(
+            keywords,
+            timeStamp,
+            maxCount,
+            from?.takeIf { it.isNotEmpty() }?.let(::listOf),
+            direction,
+            chatScope,
+            ValueCallbackImpl(
+                onSuccess = { continuation.resume(it) },
+                onError = { code, error ->
+                    continuation.resumeWithException(ChatException(code, error))
+                }
+            )
+        )
     }

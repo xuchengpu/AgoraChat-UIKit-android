@@ -5,6 +5,7 @@ import io.agora.chat.uikit.common.ChatClient
 import io.agora.chat.uikit.common.ChatConversation
 import io.agora.chat.uikit.common.ChatConversationType
 import io.agora.chat.uikit.common.ChatMessage
+import io.agora.chat.uikit.common.extensions.isSilentWithLegacyFallback
 import io.agora.chat.uikit.feature.chat.enums.ChatUIKitType
 import java.io.Serializable
 
@@ -35,7 +36,7 @@ data class ChatUIKitConversation(
      * @return The result of whether the conversation is silent.
      */
     fun isSilent(): Boolean {
-        return ChatUIKitClient.getCache().getMutedConversationList().containsKey(conversationId)
+        return chatConversation().isSilentWithLegacyFallback(conversationId)
     }
 
     /**
@@ -80,7 +81,8 @@ data class ChatUIKitConversation(
 /**
  * Get the bean of [ChatConversation] by conversation id.
  */
-fun ChatUIKitConversation.chatConversation(): ChatConversation? = ChatClient.getInstance().chatManager().getConversation(conversationId)
+fun ChatUIKitConversation.chatConversation(): ChatConversation? =
+    ChatClient.getInstance().chatManager().getConversation(conversationId, conversationType)
 
 /**
  * Get chat type from conversation type.

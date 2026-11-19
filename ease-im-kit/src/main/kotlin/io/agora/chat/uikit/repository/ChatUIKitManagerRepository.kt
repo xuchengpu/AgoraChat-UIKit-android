@@ -13,9 +13,9 @@ import io.agora.chat.uikit.common.ChatSearchDirection
 import io.agora.chat.uikit.common.ChatType
 import io.agora.chat.uikit.common.ChatValueCallback
 import io.agora.chat.uikit.common.ChatroomManager
-import io.agora.chat.uikit.common.suspends.ackConversationToRead
-import io.agora.chat.uikit.common.suspends.ackGroupMessageToRead
-import io.agora.chat.uikit.common.suspends.ackMessageToRead
+import io.agora.chat.uikit.common.suspends.clearConversationUnreadMessageCount
+import io.agora.chat.uikit.common.suspends.sendGroupMessageReadReceipt
+import io.agora.chat.uikit.common.suspends.sendMessageReadReceipt
 import io.agora.chat.uikit.common.suspends.addMessageReaction
 import io.agora.chat.uikit.common.suspends.fetchHistoryMessages
 import io.agora.chat.uikit.common.suspends.fetchPinChatMessageFromServer
@@ -27,7 +27,6 @@ import io.agora.chat.uikit.common.suspends.modifyMessage
 import io.agora.chat.uikit.common.suspends.pinChatMessage
 import io.agora.chat.uikit.common.suspends.recallChatMessage
 import io.agora.chat.uikit.common.suspends.removeMessageReaction
-import io.agora.chat.uikit.common.suspends.reportChatMessage
 import io.agora.chat.uikit.common.suspends.translationChatMessage
 import io.agora.chat.uikit.common.suspends.unPinChatMessage
 import io.agora.chat.uikit.common.utils.isMessageIdValid
@@ -93,11 +92,6 @@ class ChatUIKitManagerRepository(
                 , startMsgId, pageSize, direction).data
         }
 
-    suspend fun reportMessage(tag:String,reason:String?="",msgId: String):Int =
-        withContext(Dispatchers.IO) {
-            chatManager.reportChatMessage(msgId,tag,reason)
-        }
-
     suspend fun recallMessage(message: ChatMessage?) =
         withContext(Dispatchers.IO) {
             chatManager.recallChatMessage(message)
@@ -118,19 +112,19 @@ class ChatUIKitManagerRepository(
             chatManager.removeMessageReaction(message?.msgId, reaction)
         }
 
-    suspend fun ackConversationRead(conversationId: String?) =
+    suspend fun clearConversationUnreadMessageCount(conversationId: String?) =
         withContext(Dispatchers.IO) {
-            chatManager.ackConversationToRead(conversationId)
+            chatManager.clearConversationUnreadMessageCount(conversationId)
         }
 
-    suspend fun ackGroupMessageRead(conversationId: String?, messageId: String?, ext: String?) =
+    suspend fun sendGroupMessageReadReceipt(conversationId: String?, messageId: String?, ext: String?) =
         withContext(Dispatchers.IO) {
-            chatManager.ackGroupMessageToRead(conversationId, messageId, ext)
+            chatManager.sendGroupMessageReadReceipt(conversationId, messageId, ext)
         }
 
-    suspend fun ackMessageRead(conversationId: String?, messageId: String?) =
+    suspend fun sendMessageReadReceipt(conversationId: String?, messageId: String?) =
         withContext(Dispatchers.IO) {
-            chatManager.ackMessageToRead(conversationId, messageId)
+            chatManager.sendMessageReadReceipt(conversationId, messageId)
         }
 
     suspend fun addReaction(messageId: String?, reaction: String) =

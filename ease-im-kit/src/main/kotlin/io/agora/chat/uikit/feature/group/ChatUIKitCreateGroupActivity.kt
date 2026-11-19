@@ -13,8 +13,7 @@ import io.agora.chat.uikit.base.ChatUIKitBaseActivity
 import io.agora.chat.uikit.common.ChatClient
 import io.agora.chat.uikit.common.ChatGroup
 import io.agora.chat.uikit.common.enums.ChatUIKitListViewType
-import io.agora.chat.uikit.common.ChatGroupOptions
-import io.agora.chat.uikit.common.ChatGroupStyle
+import io.agora.chat.uikit.common.ChatGroupConfigs
 import io.agora.chat.uikit.common.ChatLog
 import io.agora.chat.uikit.common.extensions.createNewGroupMessage
 import io.agora.chat.uikit.common.extensions.hasRoute
@@ -94,14 +93,20 @@ open class ChatUIKitCreateGroupActivity:ChatUIKitBaseActivity<UikitActivityCreat
     }
 
     open fun createGroup(){
-        val chatGroupOptions = ChatGroupOptions()
-        chatGroupOptions.style = ChatGroupStyle.GroupStylePrivateMemberCanInvite
+        // Private group, members can invite others to join.
+        val configs = ChatGroupConfigs().apply {
+            isPublic = false
+            allowInvites = true
+            joinApprovalRequired = false
+            inviteNeedConfirm = false
+        }
         groupViewModel?.createGroup(
             groupName = getGroupNameRule(),
+            avatar = "",
             desc = "",
             groupUserList,
             reason = "",
-            options = chatGroupOptions
+            configs = configs
         )
     }
 

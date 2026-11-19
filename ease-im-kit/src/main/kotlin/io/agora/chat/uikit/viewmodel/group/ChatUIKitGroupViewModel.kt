@@ -7,7 +7,7 @@ import io.agora.chat.uikit.common.ChatClient
 import io.agora.chat.uikit.common.ChatConversationType
 import io.agora.chat.uikit.common.ChatError
 import io.agora.chat.uikit.common.ChatGroupManager
-import io.agora.chat.uikit.common.ChatGroupOptions
+import io.agora.chat.uikit.common.ChatGroupConfigs
 import io.agora.chat.uikit.common.ChatLog
 import io.agora.chat.uikit.common.extensions.catchChatException
 import io.agora.chat.uikit.common.extensions.collectWithCheckErrorCode
@@ -28,32 +28,9 @@ open class ChatUIKitGroupViewModel(
     private val stopTimeoutMillis: Long = 5000
 ): ChatUIKitBaseViewModel<IUIKitGroupResultView>(),IGroupRequest{
 
-    companion object{
-        const val pageSize:Int = 20
-        const val needMemberCount:Boolean = false
-        const val needRole:Boolean = false
-    }
-
     private val repository:ChatUIKitGroupRepository = ChatUIKitGroupRepository(groupManager)
     private val convRepository: ChatUIKitConversationRepository = ChatUIKitConversationRepository()
     private val threadRepository by lazy { ChatUIKitThreadRepository() }
-
-    override fun loadJoinedGroupData(page:Int) {
-        viewModelScope.launch {
-            flow {
-                emit(repository.loadJoinedGroupData(page,pageSize,needMemberCount,needRole))
-            }
-            .catchChatException { e ->
-                view?.loadGroupListFail(e.errorCode, e.description)
-            }
-            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(stopTimeoutMillis), null)
-            .collect {
-                if (it != null) {
-                    view?.loadGroupListSuccess(it.toMutableList())
-                }
-            }
-        }
-    }
 
     override fun loadLocalJoinedGroupData() {
         viewModelScope.launch {
@@ -74,14 +51,15 @@ open class ChatUIKitGroupViewModel(
 
     override fun createGroup(
         groupName: String,
+        avatar: String,
         desc: String,
         members: MutableList<String>,
         reason: String,
-        options: ChatGroupOptions
+        configs: ChatGroupConfigs
     ) {
         viewModelScope.launch {
             flow {
-                emit(repository.createGroup(groupName, desc, members, reason, options))
+                emit(repository.createGroup(groupName, avatar, desc, members, reason, configs))
             }
             .catchChatException { e ->
                 view?.createGroupFail(e.errorCode, e.description)

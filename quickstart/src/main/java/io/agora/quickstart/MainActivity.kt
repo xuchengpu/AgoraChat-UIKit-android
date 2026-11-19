@@ -3,6 +3,7 @@ package io.agora.quickstart
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.view.View
+import io.agora.chat.ChatOptions.DataSyncType
 import io.agora.quickstart.databinding.ActivityMainBinding
 import io.agora.chat.uikit.ChatUIKitClient
 import io.agora.chat.uikit.common.ChatLog
@@ -11,6 +12,8 @@ import io.agora.chat.uikit.common.extensions.showToast
 import io.agora.chat.uikit.feature.chat.enums.ChatUIKitType
 import io.agora.chat.uikit.feature.chat.activities.UIKitChatActivity
 import io.agora.chat.uikit.interfaces.ChatUIKitConnectionListener
+import io.agora.chat.uikit.model.ChatUIKitProfile
+import java.util.EnumSet
 
 class MainActivity : AppCompatActivity() {
     private val binding: ActivityMainBinding by lazy { ActivityMainBinding.inflate(layoutInflater) }
@@ -45,10 +48,17 @@ class MainActivity : AppCompatActivity() {
         ChatOptions().apply {
             // Set your own appkey here
             this.appKey = appkey
-            // Set not to log in automatically
-            this.autoLogin = false
             // Set whether confirmation of delivery is required by the recipient. Default: false
             this.requireDeliveryAck = true
+            // Enable SDK-managed user information and local data synchronization.
+            setEnableUserInfo(true)
+            setDataSyncType(
+                EnumSet.of(
+                    DataSyncType.CONVERSATIONS,
+                    DataSyncType.CONTACTS,
+                    DataSyncType.JOINED_GROUPS,
+                )
+            )
         }.let {
             ChatUIKitClient.init(applicationContext, it)
         }
@@ -60,18 +70,19 @@ class MainActivity : AppCompatActivity() {
 
     fun login(view: View) {
         val username = binding.etUserId.text.toString().trim()
-        val password = binding.etPassword.text.toString().trim()
-        if (username.isEmpty() || password.isEmpty()) {
-            showToast("Username or password cannot be empty!")
-            ChatLog.e(TAG, "Username or password cannot be empty!")
+        val chatToken = binding.etToken.text.toString().trim()
+        if (username.isEmpty() || chatToken.isEmpty()) {
+            showToast("Username or chat token cannot be empty!")
+            ChatLog.e(TAG, "Username or chat token cannot be empty!")
             return
         }
+        // Obtain this token from your app server. Do not embed user passwords or tokens.
         if (!ChatUIKitClient.isInited()) {
             showToast("Please init first!")
             ChatLog.e(TAG, "Please init first!")
             return
         }
-        ChatUIKitClient.login(username, password
+        ChatUIKitClient.login(ChatUIKitProfile(username), chatToken
             , onSuccess = {
                 showToast("Login successfully!")
                 ChatLog.e(TAG, "Login successfully!")

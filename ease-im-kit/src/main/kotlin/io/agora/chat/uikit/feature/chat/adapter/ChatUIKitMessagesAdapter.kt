@@ -14,7 +14,7 @@ import io.agora.chat.uikit.common.ChatMessage
 import io.agora.chat.uikit.common.extensions.setParentInfo
 import io.agora.chat.uikit.feature.chat.config.ChatUIKitMessageItemConfig
 import io.agora.chat.uikit.feature.chat.controllers.ChatUIKitAddExtendFunctionViewController
-import io.agora.chat.uikit.feature.chat.interfaces.OnMessageAckSendCallback
+import io.agora.chat.uikit.feature.chat.interfaces.OnMessageReadReceiptSendCallback
 import io.agora.chat.uikit.feature.chat.interfaces.OnMessageListItemClickListener
 import io.agora.chat.uikit.feature.chat.reaction.interfaces.OnChatUIKitReactionErrorListener
 import io.agora.chat.uikit.feature.chat.reply.interfaces.OnMessageReplyViewClickListener
@@ -31,7 +31,7 @@ open class ChatUIKitMessagesAdapter(
 ): ChatUIKitBaseRecyclerViewAdapter<ChatMessage>() {
     private var parentId: String? = null
     private var parentMsgId: String? = null
-    private var messageAckSendCallback: OnMessageAckSendCallback? = null
+    private var messageReadReceiptSendCallback: OnMessageReadReceiptSendCallback? = null
     private var reactionErrorListener: OnChatUIKitReactionErrorListener? = null
     private var itemClickListener: OnMessageListItemClickListener? = null
     private var replyViewClickListener: OnMessageReplyViewClickListener? = null
@@ -54,7 +54,7 @@ open class ChatUIKitMessagesAdapter(
         }
         // Set message ack send callback.
         if (holder is ChatUIKitRowViewHolder) {
-            holder.setOnMessageAckSendCallback(messageAckSendCallback)
+            holder.setOnMessageReadReceiptSendCallback(messageReadReceiptSendCallback)
         }
 
         super.onBindViewHolder(holder, position)
@@ -146,8 +146,8 @@ open class ChatUIKitMessagesAdapter(
     /**
      * Set message ack send callback.
      */
-    fun setOnMessageAckSendCallback(callback: OnMessageAckSendCallback?) {
-        this.messageAckSendCallback = callback
+    fun setOnMessageReadReceiptSendCallback(callback: OnMessageReadReceiptSendCallback?) {
+        this.messageReadReceiptSendCallback = callback
     }
 
     /**

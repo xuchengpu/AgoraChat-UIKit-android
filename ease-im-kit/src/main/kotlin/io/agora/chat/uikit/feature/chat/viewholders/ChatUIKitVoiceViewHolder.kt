@@ -6,7 +6,6 @@ import android.widget.Toast
 import io.agora.chat.uikit.R
 import io.agora.chat.uikit.common.ChatClient
 import io.agora.chat.uikit.common.ChatDownloadStatus
-import io.agora.chat.uikit.common.ChatException
 import io.agora.chat.uikit.common.ChatMessage
 import io.agora.chat.uikit.common.ChatMessageDirection
 import io.agora.chat.uikit.common.ChatMessageStatus
@@ -114,13 +113,9 @@ class ChatUIKitVoiceViewHolder(itemView: View) : ChatUIKitRowViewHolder(itemView
 
     private fun ackMessage(message: ChatMessage) {
         val chatType = message.chatType
-        if (!message.isAcked && chatType === ChatType.Chat) {
-            try {
-                ChatClient.getInstance().chatManager()
-                    .ackMessageRead(message.from, message.msgId)
-            } catch (e: ChatException) {
-                e.printStackTrace()
-            }
+        if (!message.isPeerRead && chatType === ChatType.Chat) {
+            ChatClient.getInstance().chatManager()
+                .asyncSendMessageReadReceipts(listOf(message), null)
         }
         if (!message.isListened) {
             ChatClient.getInstance().chatManager().setVoiceMessageListened(message)
